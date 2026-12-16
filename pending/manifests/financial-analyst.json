@@ -1,0 +1,18 @@
+{
+  "profession": "financial-analyst",
+  "category": "pending",
+  "updatedAt": "2026-12-16T23:23:10.665Z",
+  "items": [
+    {
+      "id": "financial-analyst-20261216-2323-011",
+      "profession": "financial-analyst",
+      "role": "Financial Analyst",
+      "title": "Financial Analyst - compact",
+      "layout": "compact",
+      "thumb": "pending/thumbs/financial-analyst/financial-analyst-20261216-2323-011.svg",
+      "data": "pending/data/financial-analyst/financial-analyst-20261216-2323-011.json",
+      "createdAt": "2026-12-16T23:23:10.665Z",
+      "status": "pending"
+    }
+  ]
+}
