@@ -1,0 +1,103 @@
+{
+  "id": "accountant-20261216-1454-010",
+  "profession": "accountant",
+  "role": "Accountant",
+  "layout": "sidebar",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Siddharth Iyer",
+    "title": "Accountant",
+    "summary": "Accountant with 7+ years of experience managing day-to-day accounting, GST/TDS compliance, and financial reporting. Known for accuracy, timely closures, and strong reconciliation practices.",
+    "email": "siddharth.iyer@example.com",
+    "phone": "+91 9810135790",
+    "location": "Delhi, India",
+    "linkedin": "https://linkedin.com/in/siddharth-iyer",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Tally Prime",
+    "GST",
+    "TDS",
+    "Reconciliation",
+    "Accounts Payable",
+    "Accounts Receivable",
+    "Financial Reporting",
+    "Excel",
+    "MIS",
+    "Compliance"
+  ],
+  "experience": [
+    {
+      "role": "Accountant",
+      "company": "Northstar Technologies",
+      "location": "Delhi, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Managed accounts payable/receivable and monthly reconciliations for 200+ vendor/customer accounts.",
+        "Prepared GST and TDS working data and supported timely statutory filings.",
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%."
+      ]
+    },
+    {
+      "role": "Junior Accountant",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%.",
+        "Maintained accurate ledger entries in Tally and resolved discrepancies through regular reconciliation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. in Information Technology",
+      "institution": "Delhi Technological University",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Reconciliation Process Cleanup",
+      "description": "Standardized reconciliation trackers and reduced pending mismatches.",
+      "tech": [
+        "Tally",
+        "Excel",
+        "GST"
+      ]
+    }
+  ],
+  "certifications": []
+}

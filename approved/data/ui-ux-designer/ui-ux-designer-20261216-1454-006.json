@@ -1,0 +1,103 @@
+{
+  "id": "ui-ux-designer-20261216-1454-006",
+  "profession": "ui-ux-designer",
+  "role": "UI/UX Designer",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#0F172A",
+    "accent": "#B45309",
+    "muted": "#64748B",
+    "line": "#E2E8F0"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Vikram Patel",
+    "title": "UI/UX Designer",
+    "summary": "UI/UX Designer with 3+ years of experience designing intuitive digital products. Skilled in user research, prototyping, and building design systems that balance user needs and business goals.",
+    "email": "vikram.patel@example.com",
+    "phone": "+91 9810081474",
+    "location": "Ahmedabad, India",
+    "linkedin": "https://linkedin.com/in/vikram-patel",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Figma",
+    "User Research",
+    "Wireframing",
+    "Prototyping",
+    "Design Systems",
+    "Usability Testing",
+    "Accessibility",
+    "Interaction Design",
+    "Visual Design",
+    "Information Architecture"
+  ],
+  "experience": [
+    {
+      "role": "UI/UX Designer",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Designed end-to-end flows for web and mobile products, improving task completion rates by 22%.",
+        "Built a reusable design system that improved design-to-development handoff speed.",
+        "Conducted usability tests and iterated on prototypes based on user feedback."
+      ]
+    },
+    {
+      "role": "Junior UI/UX Designer",
+      "company": "UrbanGrid Solutions",
+      "location": "Mumbai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Conducted usability tests and iterated on prototypes based on user feedback.",
+        "Collaborated with product and engineering teams to ship accessible, consistent interfaces."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "NIT Trichy",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "SaaS Dashboard Redesign",
+      "description": "Redesigned a complex dashboard to improve clarity and reduce user support requests.",
+      "tech": [
+        "Figma",
+        "Prototyping",
+        "Usability Testing"
+      ]
+    }
+  ],
+  "certifications": []
+}

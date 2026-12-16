@@ -1,0 +1,103 @@
+{
+  "id": "product-manager-20261216-1454-005",
+  "profession": "product-manager",
+  "role": "Product Manager",
+  "layout": "executive",
+  "palette": {
+    "bg": "#FCFCFD",
+    "text": "#111827",
+    "accent": "#9333EA",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Neha Singh",
+    "title": "Product Manager",
+    "summary": "Product Manager with 8+ years of experience leading cross-functional teams to deliver user-focused products. Strong at prioritization, roadmap planning, and translating business goals into shipped features.",
+    "email": "neha.singh@example.com",
+    "phone": "+91 9810067895",
+    "location": "Noida, India",
+    "linkedin": "https://linkedin.com/in/neha-singh",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Product Strategy",
+    "Roadmapping",
+    "User Research",
+    "Agile",
+    "Jira",
+    "PRDs",
+    "Stakeholder Management",
+    "Analytics",
+    "A/B Testing",
+    "Go-to-Market"
+  ],
+  "experience": [
+    {
+      "role": "Product Manager",
+      "company": "BrightBridge Labs",
+      "location": "Noida, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Owned roadmap and delivery for a B2B product used by 100+ client teams.",
+        "Led discovery and prioritization that increased feature adoption by 28%.",
+        "Worked with engineering, design, and sales to launch 3 major releases on time."
+      ]
+    },
+    {
+      "role": "Junior Product Manager",
+      "company": "Crescent Infotech",
+      "location": "Bengaluru, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Worked with engineering, design, and sales to launch 3 major releases on time.",
+        "Used analytics and customer feedback to define PRDs and improve onboarding completion by 20%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "VIT Vellore",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Customer Onboarding Revamp",
+      "description": "Led product changes that simplified onboarding and improved activation rates.",
+      "tech": [
+        "Analytics",
+        "User Research",
+        "Jira"
+      ]
+    }
+  ],
+  "certifications": []
+}

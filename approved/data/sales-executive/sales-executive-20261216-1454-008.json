@@ -1,0 +1,102 @@
+{
+  "id": "sales-executive-20261216-1454-008",
+  "profession": "sales-executive",
+  "role": "Sales Executive",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#1F4B99",
+    "muted": "#6B7280",
+    "line": "#D1D5DB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Aditya Nair",
+    "title": "Sales Executive",
+    "summary": "Sales Executive with 5+ years of experience in B2B sales and account growth. Proven ability to build pipelines, close deals, and maintain long-term client relationships.",
+    "email": "aditya.nair@example.com",
+    "phone": "+91 9810108632",
+    "location": "Bengaluru, India",
+    "linkedin": "https://linkedin.com/in/aditya-nair",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "B2B Sales",
+    "Lead Generation",
+    "CRM",
+    "Negotiation",
+    "Client Relationship",
+    "Pipeline Management",
+    "Cold Outreach",
+    "Presentations",
+    "Account Management",
+    "Forecasting"
+  ],
+  "experience": [
+    {
+      "role": "Sales Executive",
+      "company": "Crescent Infotech",
+      "location": "Bengaluru, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Generated and managed a pipeline worth INR 1.5Cr+ through outbound and inbound leads.",
+        "Achieved 115% of quarterly sales target through consultative selling and follow-ups.",
+        "Built strong client relationships that improved repeat business by 20%."
+      ]
+    },
+    {
+      "role": "Junior Sales Executive",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Built strong client relationships that improved repeat business by 20%.",
+        "Used CRM to track opportunities, forecast revenue, and improve sales process visibility."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "SRM Institute of Science and Technology",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Regional Sales Expansion",
+      "description": "Supported expansion into new accounts through targeted outreach and demos.",
+      "tech": [
+        "CRM",
+        "Sales Presentations"
+      ]
+    }
+  ],
+  "certifications": []
+}

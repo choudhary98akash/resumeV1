@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.993Z",
+  "professions": [
+    {
+      "id": "backend-developer",
+      "label": "Backend Developer",
+      "count": 1,
+      "file": "backend-developer.json"
+    },
+    {
+      "id": "data-analyst",
+      "label": "Data Analyst",
+      "count": 1,
+      "file": "data-analyst.json"
+    },
+    {
+      "id": "devops-engineer",
+      "label": "DevOps Engineer",
+      "count": 1,
+      "file": "devops-engineer.json"
+    },
+    {
+      "id": "digital-marketer",
+      "label": "Digital Marketer",
+      "count": 1,
+      "file": "digital-marketer.json"
+    },
+    {
+      "id": "frontend-developer",
+      "label": "Frontend Developer",
+      "count": 1,
+      "file": "frontend-developer.json"
+    },
+    {
+      "id": "product-manager",
+      "label": "Product Manager",
+      "count": 1,
+      "file": "product-manager.json"
+    },
+    {
+      "id": "sales-executive",
+      "label": "Sales Executive",
+      "count": 1,
+      "file": "sales-executive.json"
+    },
+    {
+      "id": "ui-ux-designer",
+      "label": "UI/UX Designer",
+      "count": 1,
+      "file": "ui-ux-designer.json"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "profession": "sales-executive",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.966Z",
+  "items": [
+    {
+      "id": "sales-executive-20261216-1454-008",
+      "profession": "sales-executive",
+      "role": "Sales Executive",
+      "title": "Sales Executive - modern professional",
+      "layout": "modern-professional",
+      "thumb": "approved/thumbs/sales-executive/sales-executive-20261216-1454-008.svg",
+      "data": "approved/data/sales-executive/sales-executive-20261216-1454-008.json",
+      "createdAt": "2026-12-16T14:54:43.966Z",
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "profession": "devops-engineer",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.954Z",
+  "items": [
+    {
+      "id": "devops-engineer-20261216-1454-004",
+      "profession": "devops-engineer",
+      "role": "DevOps Engineer",
+      "title": "DevOps Engineer - compact",
+      "layout": "compact",
+      "thumb": "approved/thumbs/devops-engineer/devops-engineer-20261216-1454-004.svg",
+      "data": "approved/data/devops-engineer/devops-engineer-20261216-1454-004.json",
+      "createdAt": "2026-12-16T14:54:43.954Z",
+      "status": "approved"
+    }
+  ]
+}

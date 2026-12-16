@@ -1,0 +1,18 @@
+{
+  "profession": "frontend-developer",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.941Z",
+  "items": [
+    {
+      "id": "frontend-developer-20261216-1454-001",
+      "profession": "frontend-developer",
+      "role": "Frontend Developer",
+      "title": "Frontend Developer - modern professional",
+      "layout": "modern-professional",
+      "thumb": "approved/thumbs/frontend-developer/frontend-developer-20261216-1454-001.svg",
+      "data": "approved/data/frontend-developer/frontend-developer-20261216-1454-001.json",
+      "createdAt": "2026-12-16T14:54:43.941Z",
+      "status": "approved"
+    }
+  ]
+}

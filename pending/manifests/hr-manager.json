@@ -1,0 +1,18 @@
+{
+  "profession": "hr-manager",
+  "category": "pending",
+  "updatedAt": "2026-12-16T14:54:46.764Z",
+  "items": [
+    {
+      "id": "hr-manager-20261216-1454-009",
+      "profession": "hr-manager",
+      "role": "HR Manager",
+      "title": "HR Manager - split header",
+      "layout": "split-header",
+      "thumb": "pending/thumbs/hr-manager/hr-manager-20261216-1454-009.svg",
+      "data": "pending/data/hr-manager/hr-manager-20261216-1454-009.json",
+      "createdAt": "2026-12-16T14:54:46.764Z",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "profession": "data-analyst",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.951Z",
+  "items": [
+    {
+      "id": "data-analyst-20261216-1454-003",
+      "profession": "data-analyst",
+      "role": "Data Analyst",
+      "title": "Data Analyst - sidebar",
+      "layout": "sidebar",
+      "thumb": "approved/thumbs/data-analyst/data-analyst-20261216-1454-003.svg",
+      "data": "approved/data/data-analyst/data-analyst-20261216-1454-003.json",
+      "createdAt": "2026-12-16T14:54:43.951Z",
+      "status": "approved"
+    }
+  ]
+}

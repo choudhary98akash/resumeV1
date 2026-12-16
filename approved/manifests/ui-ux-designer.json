@@ -1,0 +1,18 @@
+{
+  "profession": "ui-ux-designer",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.961Z",
+  "items": [
+    {
+      "id": "ui-ux-designer-20261216-1454-006",
+      "profession": "ui-ux-designer",
+      "role": "UI/UX Designer",
+      "title": "UI/UX Designer - minimal",
+      "layout": "minimal",
+      "thumb": "approved/thumbs/ui-ux-designer/ui-ux-designer-20261216-1454-006.svg",
+      "data": "approved/data/ui-ux-designer/ui-ux-designer-20261216-1454-006.json",
+      "createdAt": "2026-12-16T14:54:43.961Z",
+      "status": "approved"
+    }
+  ]
+}

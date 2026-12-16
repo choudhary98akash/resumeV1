@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeV1 Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="bracket">[</span>alfadev<span class="bracket">]</span> <span class="brand-sub">resume admin</span></div>
+      <p class="muted">Manage pending and approved resumes. Run locally. GitHub token is stored only in this browser.</p>
+
+      <label class="field">GitHub Owner
+        <input id="cfgOwner" class="input" value="choudhary98akash">
+      </label>
+      <label class="field">Repo
+        <input id="cfgRepo" class="input" value="resumeV1">
+      </label>
+      <label class="field">Branch
+        <input id="cfgBranch" class="input" value="main">
+      </label>
+      <label class="field">GitHub PAT (repo contents write)
+        <input id="cfgToken" class="input" type="password" placeholder="ghp_...">
+      </label>
+      <div class="row">
+        <button id="saveCfgBtn" class="btn">Save Config</button>
+        <button id="clearTokenBtn" class="btn btn-ghost">Clear Token</button>
+      </div>
+
+      <hr class="sep">
+      <label class="field">Source
+        <select id="sourceMode" class="input">
+          <option value="local">Local files (preview)</option>
+          <option value="github">GitHub API</option>
+        </select>
+      </label>
+      <label class="field">Profession filter
+        <select id="professionFilter" class="input">
+          <option value="all">All professions</option>
+        </select>
+      </label>
+      <label class="field">Search
+        <input id="searchInput" class="input" placeholder="Name, role, id...">
+      </label>
+      <button id="refreshBtn" class="btn btn-primary">Refresh</button>
+      <div id="status" class="status">Ready.</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1>Resume Review Console</h1>
+          <p class="muted">Pending resumes are generated hourly. Approve only industry-standard, ready resumes.</p>
+        </div>
+        <div class="tabs">
+          <button class="tab active" data-tab="pending">Pending <span id="pendingCount" class="count">0</span></button>
+          <button class="tab" data-tab="approved">Approved <span id="approvedCount" class="count">0</span></button>
+        </div>
+      </header>
+
+      <section id="cards" class="cards"></section>
+    </main>
+  </div>
+
+  <div id="editModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <h2 id="editTitle">Edit Resume</h2>
+          <p id="editMeta" class="muted"></p>
+        </div>
+        <button id="closeModalBtn" class="btn btn-ghost">Close</button>
+      </div>
+      <div class="modal-body">
+        <div class="edit-grid">
+          <label class="field">Name<input id="fName" class="input"></label>
+          <label class="field">Title<input id="fTitle" class="input"></label>
+          <label class="field">Email<input id="fEmail" class="input"></label>
+          <label class="field">Phone<input id="fPhone" class="input"></label>
+          <label class="field">Location<input id="fLocation" class="input"></label>
+          <label class="field">LinkedIn<input id="fLinkedin" class="input"></label>
+          <label class="field full">Summary<textarea id="fSummary" class="input" rows="4"></textarea></label>
+          <label class="field">Accent color<input id="fAccent" class="input" type="color" value="#1F4B99"></label>
+          <label class="field">Text color<input id="fText" class="input" type="color" value="#111827"></label>
+          <label class="field">Background<input id="fBg" class="input" type="color" value="#FFFFFF"></label>
+          <label class="field">Muted color<input id="fMuted" class="input" type="color" value="#6B7280"></label>
+          <label class="field full">Skills (comma separated)<input id="fSkills" class="input"></label>
+          <label class="field full">Experience JSON (array)<textarea id="fExperience" class="input mono" rows="8"></textarea></label>
+          <label class="field full">Education JSON (array)<textarea id="fEducation" class="input mono" rows="5"></textarea></label>
+          <label class="field full">Projects JSON (array)<textarea id="fProjects" class="input mono" rows="5"></textarea></label>
+          <label class="field full">Sections order (comma separated)<input id="fOrder" class="input"></label>
+          <label class="field full">Visible sections JSON<textarea id="fVisible" class="input mono" rows="3"></textarea></label>
+          <label class="field full">Headings JSON<textarea id="fHeadings" class="input mono" rows="4"></textarea></label>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button id="deleteFromModalBtn" class="btn btn-danger">Delete</button>
+        <div class="spacer"></div>
+        <button id="saveEditBtn" class="btn btn-primary">Save to GitHub</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

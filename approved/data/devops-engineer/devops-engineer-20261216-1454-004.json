@@ -1,0 +1,103 @@
+{
+  "id": "devops-engineer-20261216-1454-004",
+  "profession": "devops-engineer",
+  "role": "DevOps Engineer",
+  "layout": "compact",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#18181B",
+    "accent": "#166534",
+    "muted": "#71717A",
+    "line": "#D4D4D8"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Karan Malhotra",
+    "title": "DevOps Engineer",
+    "summary": "DevOps Engineer with 7+ years of experience automating infrastructure and CI/CD pipelines. Focused on reliable deployments, observability, and cost-efficient cloud operations.",
+    "email": "karan.malhotra@example.com",
+    "phone": "+91 9810054316",
+    "location": "Gurugram, India",
+    "linkedin": "https://linkedin.com/in/karan-malhotra",
+    "github": "https://github.com/karan4",
+    "website": ""
+  },
+  "skills": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Terraform",
+    "Linux",
+    "Monitoring",
+    "GitHub Actions",
+    "Bash",
+    "Networking"
+  ],
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Built CI/CD pipelines that reduced deployment time from 45 minutes to 10 minutes.",
+        "Managed cloud infrastructure on AWS and improved system uptime to 99.9%.",
+        "Implemented monitoring and alerts that reduced incident response time by 30%."
+      ]
+    },
+    {
+      "role": "Junior DevOps Engineer",
+      "company": "PrimeStack Digital",
+      "location": "Jaipur, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Implemented monitoring and alerts that reduced incident response time by 30%.",
+        "Automated infrastructure provisioning with Terraform, reducing manual setup errors."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA",
+      "institution": "Anna University",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "CI/CD Pipeline Automation",
+      "description": "Automated build, test, and deployment workflows for multi-service applications.",
+      "tech": [
+        "GitHub Actions",
+        "Docker",
+        "AWS"
+      ]
+    }
+  ],
+  "certifications": []
+}

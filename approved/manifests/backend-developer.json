@@ -1,0 +1,18 @@
+{
+  "profession": "backend-developer",
+  "category": "approved",
+  "updatedAt": "2026-12-16T14:54:43.947Z",
+  "items": [
+    {
+      "id": "backend-developer-20261216-1454-002",
+      "profession": "backend-developer",
+      "role": "Backend Developer",
+      "title": "Backend Developer - split header",
+      "layout": "split-header",
+      "thumb": "approved/thumbs/backend-developer/backend-developer-20261216-1454-002.svg",
+      "data": "approved/data/backend-developer/backend-developer-20261216-1454-002.json",
+      "createdAt": "2026-12-16T14:54:43.947Z",
+      "status": "approved"
+    }
+  ]
+}
