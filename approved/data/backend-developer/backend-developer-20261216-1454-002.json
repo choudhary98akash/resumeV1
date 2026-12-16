@@ -99,5 +99,8 @@
       ]
     }
   ],
-  "certifications": []
+  "certifications": [],
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": null
 }

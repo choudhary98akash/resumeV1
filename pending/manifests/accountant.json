@@ -1,7 +1,7 @@
 {
   "profession": "accountant",
   "category": "pending",
-  "updatedAt": "2026-12-16T14:54:46.773Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "accountant-20261216-1454-010",
@@ -12,7 +12,10 @@
       "thumb": "pending/thumbs/accountant/accountant-20261216-1454-010.svg",
       "data": "pending/data/accountant/accountant-20261216-1454-010.json",
       "createdAt": "2026-12-16T14:54:46.773Z",
-      "status": "pending"
+      "status": "pending",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }

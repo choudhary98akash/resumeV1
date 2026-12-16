@@ -1,7 +1,7 @@
 {
   "profession": "backend-developer",
   "category": "approved",
-  "updatedAt": "2026-12-16T14:54:43.947Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "backend-developer-20261216-1454-002",
@@ -12,7 +12,10 @@
       "thumb": "approved/thumbs/backend-developer/backend-developer-20261216-1454-002.svg",
       "data": "approved/data/backend-developer/backend-developer-20261216-1454-002.json",
       "createdAt": "2026-12-16T14:54:43.947Z",
-      "status": "approved"
+      "status": "approved",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }

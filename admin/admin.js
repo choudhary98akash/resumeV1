@@ -200,6 +200,39 @@
     return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
 
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function hashCode(str) { let h = 0; for (let i = 0; i < str.length; i++) h = ((h << 5) - h) + str.charCodeAt(i) | 0; return Math.abs(h); }
+  function buildThumbSVG(r) {
+    const p = r.palette || {}; const accent = p.accent || '#1F4B99'; const text = p.text || '#111827'; const muted = p.muted || '#6B7280'; const bg = p.bg || '#FFFFFF';
+    const name = esc((r.profile && r.profile.name) || 'Resume'); const title = esc((r.profile && r.profile.title) || ''); const exp = (r.experience || [])[0] || {};
+    const bullets = (exp.highlights || []).slice(0, 2).map(b => `<text x="24" y="__Y__" font-size="6.5" fill="${text}" font-family="Arial">${esc(String(b).slice(0, 58))}</text>`);
+    const skillBoxes = (r.skills || []).slice(0, 6).map((sk, i) => { const x = 24 + (i % 3) * 62; const y = 188 + Math.floor(i / 3) * 16; return `<rect x="${x}" y="${y}" width="56" height="12" rx="2" fill="${accent}" fill-opacity="0.10"/><text x="${x+4}" y="${y+8.5}" font-size="5.5" fill="${text}" font-family="Arial">${esc(String(sk).slice(0,12))}</text>`; }).join('');
+    const h = (k) => esc((r.headings && r.headings[k]) || k);
+    const lines = [
+      `<rect width="210" height="297" fill="${bg}"/>`,
+      `<rect x="0" y="0" width="210" height="34" fill="${accent}"/>`,
+      `<text x="24" y="18" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Georgia,serif">${name}</text>`,
+      `<text x="24" y="28" font-size="7" fill="#FFFFFF" fill-opacity="0.9" font-family="Arial">${title}</text>`,
+      `<text x="24" y="52" font-size="7.5" font-weight="700" fill="${accent}" font-family="Arial">${h('summary').toUpperCase()}</text>`,
+      `<line x1="24" y1="55" x2="186" y2="55" stroke="${accent}" stroke-width="0.8"/>`,
+      `<text x="24" y="66" font-size="5.8" fill="${muted}" font-family="Arial">${esc(String((r.profile && r.profile.summary) || '').slice(0, 95))}</text>`,
+      `<text x="24" y="84" font-size="7.5" font-weight="700" fill="${accent}" font-family="Arial">${h('experience').toUpperCase()}</text>`,
+      `<line x1="24" y1="87" x2="186" y2="87" stroke="${accent}" stroke-width="0.8"/>`,
+      `<text x="24" y="98" font-size="7" font-weight="700" fill="${text}" font-family="Arial">${esc(exp.title || '')}</text>`,
+      `<text x="24" y="107" font-size="5.8" fill="${muted}" font-family="Arial">${esc([exp.company, exp.dates].filter(Boolean).join(' | '))}</text>`,
+    ];
+    let y = 118; bullets.forEach(b => { lines.push(b.replace('__Y__', String(y))); y += 10; });
+    lines.push(`<text x="24" y="150" font-size="7.5" font-weight="700" fill="${accent}" font-family="Arial">${h('skills').toUpperCase()}</text>`);
+    lines.push(`<line x1="24" y1="153" x2="186" y2="153" stroke="${accent}" stroke-width="0.8"/>`);
+    lines.push(skillBoxes);
+    lines.push(`<text x="24" y="236" font-size="7.5" font-weight="700" fill="${accent}" font-family="Arial">${h('education').toUpperCase()}</text>`);
+    lines.push(`<line x1="24" y1="239" x2="186" y2="239" stroke="${accent}" stroke-width="0.8"/>`);
+    const edu = (r.education || [])[0] || {};
+    lines.push(`<text x="24" y="250" font-size="6.5" fill="${text}" font-family="Arial">${esc(edu.degree || '')}</text>`);
+    lines.push(`<text x="24" y="259" font-size="5.8" fill="${muted}" font-family="Arial">${esc([edu.school, edu.dates].filter(Boolean).join(' | '))}</text>`);
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="210" height="297" viewBox="0 0 210 297">\n${lines.join('\n')}\n</svg>\n`;
+  }
+
   function resolveThumb(item) {
     if (state.source === 'github') {
       return 'https://raw.githubusercontent.com/' + state.config.owner + '/' + state.config.repo + '/' + state.config.branch + '/' + item.thumb;
@@ -324,14 +357,48 @@
         return;
       }
       setStatus('Saving resume JSON to GitHub...', '');
+      updated.templateVersion = Number(updated.templateVersion || 1) + 1;
+      updated.updatedAt = new Date().toISOString();
+      updated.schemaVersion = updated.schemaVersion || 1;
+
       var sha = state.editing.sha;
       if (!sha) {
         var current = await ghGetJson(item.data);
         sha = current.sha;
       }
       await ghPutFile(item.data, JSON.stringify(updated, null, 2) + '\n', 'chore(admin): update resume ' + item.id, sha);
+
+      setStatus('Regenerating SVG thumb...', '');
+      var thumbSvg = buildThumbSVG(updated);
+      try {
+        var thumbFile = await ghGetSha(item.thumb);
+        await ghPutFile(item.thumb, thumbSvg, 'chore(admin): regenerate thumb ' + item.id, thumbFile.sha);
+      } catch (e) {
+        await ghPutFile(item.thumb, thumbSvg, 'chore(admin): regenerate thumb ' + item.id);
+      }
+
+      setStatus('Updating manifest...', '');
+      var mPath = item._category + '/manifests/' + item.profession + '.json';
+      var mRes = await ghGetJson(mPath);
+      var manifest = mRes.json;
+      (manifest.items || []).forEach(function (it) {
+        if (it.id === item.id) {
+          it.templateVersion = updated.templateVersion;
+          it.updatedAt = updated.updatedAt;
+          it.title = (updated.profile && updated.profile.name) || it.title;
+          it.role = (updated.profile && updated.profile.title) || it.role;
+        }
+      });
+      manifest.updatedAt = new Date().toISOString();
+      await ghPutFile(mPath, JSON.stringify(manifest, null, 2) + '\n', 'chore(admin): update manifest for ' + item.id, mRes.sha);
+
+      var iPath = item._category + '/manifests/index.json';
+      var iRes = await ghGetJson(iPath);
+      iRes.json.updatedAt = new Date().toISOString();
+      await ghPutFile(iPath, JSON.stringify(iRes.json, null, 2) + '\n', 'chore(admin): touch index for ' + item.id, iRes.sha);
+
       state.editing.sha = null;
-      setStatus('Saved ' + item.id + ' to GitHub.', 'ok');
+      setStatus('Saved ' + item.id + ' (v' + updated.templateVersion + ') and regenerated thumb.', 'ok');
       closeModal();
       await refresh();
     } catch (e) {

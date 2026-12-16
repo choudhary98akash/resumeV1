@@ -1,7 +1,7 @@
 {
   "profession": "sales-executive",
   "category": "approved",
-  "updatedAt": "2026-12-16T14:54:43.966Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "sales-executive-20261216-1454-008",
@@ -12,7 +12,10 @@
       "thumb": "approved/thumbs/sales-executive/sales-executive-20261216-1454-008.svg",
       "data": "approved/data/sales-executive/sales-executive-20261216-1454-008.json",
       "createdAt": "2026-12-16T14:54:43.966Z",
-      "status": "approved"
+      "status": "approved",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }

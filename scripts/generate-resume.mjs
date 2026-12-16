@@ -190,6 +190,12 @@ function main() {
     console.log(`Created ${TARGET} resume: ${resume.id}`);
   }
   index.professions.sort((a,b)=>a.label.localeCompare(b.label));
+  index.updatedAt = new Date().toISOString();
+  for (const pIndex of index.professions) {
+    const m = loadManifest(TARGET, pIndex.id, { profession: pIndex.id, category: TARGET, updatedAt: new Date().toISOString(), items: [] });
+    m.updatedAt = new Date().toISOString();
+    saveManifest(TARGET, pIndex.id, m);
+  }
   saveIndex(TARGET, index);
   console.log(`Done. Created ${total} resume(s) in ${TARGET}.`);
 }

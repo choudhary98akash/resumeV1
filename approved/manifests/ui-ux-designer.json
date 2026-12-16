@@ -1,7 +1,7 @@
 {
   "profession": "ui-ux-designer",
   "category": "approved",
-  "updatedAt": "2026-12-16T14:54:43.961Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "ui-ux-designer-20261216-1454-006",
@@ -12,7 +12,10 @@
       "thumb": "approved/thumbs/ui-ux-designer/ui-ux-designer-20261216-1454-006.svg",
       "data": "approved/data/ui-ux-designer/ui-ux-designer-20261216-1454-006.json",
       "createdAt": "2026-12-16T14:54:43.961Z",
-      "status": "approved"
+      "status": "approved",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }

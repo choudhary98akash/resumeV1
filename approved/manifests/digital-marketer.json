@@ -1,7 +1,7 @@
 {
   "profession": "digital-marketer",
   "category": "approved",
-  "updatedAt": "2026-12-16T14:54:43.963Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "digital-marketer-20261216-1454-007",
@@ -12,7 +12,10 @@
       "thumb": "approved/thumbs/digital-marketer/digital-marketer-20261216-1454-007.svg",
       "data": "approved/data/digital-marketer/digital-marketer-20261216-1454-007.json",
       "createdAt": "2026-12-16T14:54:43.963Z",
-      "status": "approved"
+      "status": "approved",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "profession": "product-manager",
   "category": "approved",
-  "updatedAt": "2026-12-16T14:54:43.956Z",
+  "updatedAt": "2026-12-16T17:27:18Z",
   "items": [
     {
       "id": "product-manager-20261216-1454-005",
@@ -12,7 +12,10 @@
       "thumb": "approved/thumbs/product-manager/product-manager-20261216-1454-005.svg",
       "data": "approved/data/product-manager/product-manager-20261216-1454-005.json",
       "createdAt": "2026-12-16T14:54:43.956Z",
-      "status": "approved"
+      "status": "approved",
+      "templateVersion": 1,
+      "updatedAt": null,
+      "schemaVersion": 1
     }
   ]
 }
