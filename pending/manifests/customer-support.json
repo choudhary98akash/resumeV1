@@ -1,0 +1,21 @@
+{
+  "profession": "customer-support",
+  "category": "pending",
+  "updatedAt": "2026-12-17T17:40:41.288Z",
+  "items": [
+    {
+      "id": "customer-support-20261217-1740-014",
+      "profession": "customer-support",
+      "role": "Customer Support Specialist",
+      "title": "Customer Support Specialist - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/customer-support/customer-support-20261217-1740-014.svg",
+      "data": "pending/data/customer-support/customer-support-20261217-1740-014.json",
+      "createdAt": "2026-12-17T17:40:41.288Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-17T17:40:41.287Z"
+    }
+  ]
+}
