@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-17T11:27:20.089Z",
+  "id": "operations-manager-20261217-1127-013",
+  "profession": "operations-manager",
+  "role": "Operations Manager",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FCFCFD",
+    "text": "#111827",
+    "accent": "#9333EA",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Sneha Kulkarni",
+    "title": "Operations Manager",
+    "summary": "Operations Manager with 4+ years of experience improving processes and managing day-to-day business operations. Strong at team coordination, vendor management, and cost control.",
+    "email": "sneha.kulkarni@example.com",
+    "phone": "+91 9810176527",
+    "location": "Chennai, India",
+    "linkedin": "https://linkedin.com/in/sneha-kulkarni",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Operations Management",
+    "Process Improvement",
+    "Vendor Management",
+    "Team Leadership",
+    "SOPs",
+    "Inventory",
+    "Reporting",
+    "Cost Control",
+    "Logistics",
+    "Quality"
+  ],
+  "experience": [
+    {
+      "role": "Operations Manager",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed daily operations and improved process adherence across teams.",
+        "Reduced operational delays by 18% by implementing SOPs and tracking dashboards.",
+        "Coordinated with vendors and internal stakeholders to improve service delivery timelines."
+      ]
+    },
+    {
+      "role": "Junior Operations Manager",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Coordinated with vendors and internal stakeholders to improve service delivery timelines.",
+        "Led a team of 12+ and monitored KPIs to ensure quality and efficiency."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "BITS Pilani",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "SOP Implementation",
+      "description": "Created SOPs and checklists to standardize operations and reduce errors.",
+      "tech": [
+        "Operations",
+        "Reporting",
+        "SOPs"
+      ]
+    }
+  ],
+  "certifications": []
+}

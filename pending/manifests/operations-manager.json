@@ -1,0 +1,21 @@
+{
+  "profession": "operations-manager",
+  "category": "pending",
+  "updatedAt": "2026-12-17T11:27:20.090Z",
+  "items": [
+    {
+      "id": "operations-manager-20261217-1127-013",
+      "profession": "operations-manager",
+      "role": "Operations Manager",
+      "title": "Operations Manager - minimal",
+      "layout": "minimal",
+      "thumb": "pending/thumbs/operations-manager/operations-manager-20261217-1127-013.svg",
+      "data": "pending/data/operations-manager/operations-manager-20261217-1127-013.json",
+      "createdAt": "2026-12-17T11:27:20.090Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-17T11:27:20.089Z"
+    }
+  ]
+}
