@@ -1,4 +1,4 @@
-﻿import fs from 'fs';
+import fs from 'fs';
 import path from 'path';
 
 const ROOT = process.cwd();
@@ -118,7 +118,11 @@ function createResume(profession, seq, target) {
   const id = `${profession.id}-${stamp}-${String(seq).padStart(3,'0')}`;
   const dataPath = `${target}/data/${profession.id}/${id}.json`;
   const thumbPath = `${target}/thumbs/${profession.id}/${id}.svg`;
+  const now = new Date().toISOString();
   const resume = {
+    schemaVersion: 1,
+    templateVersion: 1,
+    updatedAt: now,
     id,
     profession: profession.id,
     role: profession.role,
@@ -178,7 +182,20 @@ function main() {
 
     const pManifest = loadProfessionManifest(TARGET, profession.id);
     if (pManifest.items.some(it => it.id === resume.id)) throw new Error('Duplicate ID');
-    pManifest.items.unshift({ id: resume.id, profession: profession.id, role: resume.role, title: `${resume.role} - ${resume.layout.replace(/-/g,' ')}`, layout: resume.layout, thumb: thumbPath, data: dataPath, createdAt: new Date().toISOString(), status: TARGET });
+    pManifest.items.unshift({
+      id: resume.id,
+      profession: profession.id,
+      role: resume.role,
+      title: `${resume.role} - ${resume.layout.replace(/-/g,' ')}`,
+      layout: resume.layout,
+      thumb: thumbPath,
+      data: dataPath,
+      createdAt: new Date().toISOString(),
+      status: TARGET,
+      schemaVersion: resume.schemaVersion || 1,
+      templateVersion: resume.templateVersion || 1,
+      updatedAt: resume.updatedAt || new Date().toISOString()
+    });
     saveProfessionManifest(TARGET, profession.id, pManifest);
 
     let pIndex = index.professions.find(p => p.id === profession.id);
@@ -191,11 +208,6 @@ function main() {
   }
   index.professions.sort((a,b)=>a.label.localeCompare(b.label));
   index.updatedAt = new Date().toISOString();
-  for (const pIndex of index.professions) {
-    const m = loadManifest(TARGET, pIndex.id, { profession: pIndex.id, category: TARGET, updatedAt: new Date().toISOString(), items: [] });
-    m.updatedAt = new Date().toISOString();
-    saveManifest(TARGET, pIndex.id, m);
-  }
   saveIndex(TARGET, index);
   console.log(`Done. Created ${total} resume(s) in ${TARGET}.`);
 }
