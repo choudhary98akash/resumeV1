@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-17T09:12:57.312Z",
+  "id": "business-analyst-20261217-0912-012",
+  "profession": "business-analyst",
+  "role": "Business Analyst",
+  "layout": "executive",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#18181B",
+    "accent": "#166534",
+    "muted": "#71717A",
+    "line": "#D4D4D8"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Arjun Gupta",
+    "title": "Business Analyst",
+    "summary": "Business Analyst with 3+ years of experience bridging business and technology teams. Skilled in requirement gathering, process mapping, and delivering clear documentation for successful product delivery.",
+    "email": "arjun.gupta@example.com",
+    "phone": "+91 9810162948",
+    "location": "Hyderabad, India",
+    "linkedin": "https://linkedin.com/in/arjun-gupta",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Requirements Gathering",
+    "BRD/FRD",
+    "SQL",
+    "Process Mapping",
+    "Stakeholder Management",
+    "Jira",
+    "UAT",
+    "Agile",
+    "Data Analysis",
+    "Documentation"
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "SummitWorks",
+      "location": "Hyderabad, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Gathered and documented business requirements for projects impacting 5+ internal teams.",
+        "Created process maps and user stories that improved development clarity and reduced rework.",
+        "Coordinated UAT and tracked issues to ensure smooth feature releases."
+      ]
+    },
+    {
+      "role": "Junior Business Analyst",
+      "company": "BrightBridge Labs",
+      "location": "Noida, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Coordinated UAT and tracked issues to ensure smooth feature releases.",
+        "Used SQL and reports to validate business data and support decision-making."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "Pune Institute of Technology",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Workflow Automation Requirement",
+      "description": "Documented requirements for an internal workflow automation initiative.",
+      "tech": [
+        "Jira",
+        "SQL",
+        "Process Mapping"
+      ]
+    }
+  ],
+  "certifications": []
+}

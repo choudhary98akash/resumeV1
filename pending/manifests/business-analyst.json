@@ -1,0 +1,21 @@
+{
+  "profession": "business-analyst",
+  "category": "pending",
+  "updatedAt": "2026-12-17T09:12:57.313Z",
+  "items": [
+    {
+      "id": "business-analyst-20261217-0912-012",
+      "profession": "business-analyst",
+      "role": "Business Analyst",
+      "title": "Business Analyst - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/business-analyst/business-analyst-20261217-0912-012.svg",
+      "data": "pending/data/business-analyst/business-analyst-20261217-0912-012.json",
+      "createdAt": "2026-12-17T09:12:57.313Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-17T09:12:57.312Z"
+    }
+  ]
+}
