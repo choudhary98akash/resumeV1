@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-18T14:42:03.425Z",
+  "id": "backend-developer-20261218-1442-018",
+  "profession": "backend-developer",
+  "role": "Backend Developer",
+  "layout": "compact",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Manish Tiwari",
+    "title": "Backend Developer",
+    "summary": "Backend Developer with 3+ years of experience designing APIs and data models for high-traffic applications. Focused on reliability, security, and performance in production systems.",
+    "email": "manish.tiwari@example.com",
+    "phone": "+91 9810244422",
+    "location": "Bengaluru, India",
+    "linkedin": "https://linkedin.com/in/manish-tiwari",
+    "github": "https://github.com/manish18",
+    "website": ""
+  },
+  "skills": [
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "MongoDB",
+    "REST APIs",
+    "Redis",
+    "Docker",
+    "AWS",
+    "Security",
+    "Testing"
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Crescent Infotech",
+      "location": "Bengaluru, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Designed REST APIs serving 1M+ requests per month with consistent response times.",
+        "Optimized database indexes and queries, cutting slow query incidents by 40%.",
+        "Implemented authentication, input validation, and logging to strengthen application security."
+      ]
+    },
+    {
+      "role": "Junior Backend Developer",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Implemented authentication, input validation, and logging to strengthen application security.",
+        "Containerized services with Docker and improved deployment consistency across environments."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA",
+      "institution": "SRM Institute of Science and Technology",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "API Gateway Service",
+      "description": "Built a secure API layer for authentication, rate limiting, and request routing.",
+      "tech": [
+        "Node.js",
+        "Redis",
+        "Docker"
+      ]
+    }
+  ],
+  "certifications": []
+}

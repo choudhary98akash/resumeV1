@@ -1,13 +1,19 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-18T07:46:02.012Z",
+  "updatedAt": "2026-12-18T14:42:03.436Z",
   "professions": [
     {
       "id": "accountant",
       "label": "Accountant",
       "count": 1,
       "file": "accountant.json"
+    },
+    {
+      "id": "backend-developer",
+      "label": "Backend Developer",
+      "count": 1,
+      "file": "backend-developer.json"
     },
     {
       "id": "business-analyst",
