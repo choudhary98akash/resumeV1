@@ -1,0 +1,21 @@
+{
+  "profession": "data-analyst",
+  "category": "pending",
+  "updatedAt": "2026-12-18T19:29:48.377Z",
+  "items": [
+    {
+      "id": "data-analyst-20261218-1929-019",
+      "profession": "data-analyst",
+      "role": "Data Analyst",
+      "title": "Data Analyst - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/data-analyst/data-analyst-20261218-1929-019.svg",
+      "data": "pending/data/data-analyst/data-analyst-20261218-1929-019.json",
+      "createdAt": "2026-12-18T19:29:48.377Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-18T19:29:48.376Z"
+    }
+  ]
+}

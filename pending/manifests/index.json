@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-18T14:42:03.436Z",
+  "updatedAt": "2026-12-18T19:29:48.385Z",
   "professions": [
     {
       "id": "accountant",
@@ -26,6 +26,12 @@
       "label": "Customer Support",
       "count": 1,
       "file": "customer-support.json"
+    },
+    {
+      "id": "data-analyst",
+      "label": "Data Analyst",
+      "count": 1,
+      "file": "data-analyst.json"
     },
     {
       "id": "financial-analyst",
