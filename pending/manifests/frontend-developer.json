@@ -1,0 +1,21 @@
+{
+  "profession": "frontend-developer",
+  "category": "pending",
+  "updatedAt": "2026-12-18T07:46:02.003Z",
+  "items": [
+    {
+      "id": "frontend-developer-20261218-0746-017",
+      "profession": "frontend-developer",
+      "role": "Frontend Developer",
+      "title": "Frontend Developer - sidebar",
+      "layout": "sidebar",
+      "thumb": "pending/thumbs/frontend-developer/frontend-developer-20261218-0746-017.svg",
+      "data": "pending/data/frontend-developer/frontend-developer-20261218-0746-017.json",
+      "createdAt": "2026-12-18T07:46:02.003Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-18T07:46:02.002Z"
+    }
+  ]
+}

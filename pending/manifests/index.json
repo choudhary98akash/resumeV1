@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-18T01:14:00.591Z",
+  "updatedAt": "2026-12-18T07:46:02.012Z",
   "professions": [
     {
       "id": "accountant",
@@ -26,6 +26,12 @@
       "label": "Financial Analyst",
       "count": 1,
       "file": "financial-analyst.json"
+    },
+    {
+      "id": "frontend-developer",
+      "label": "Frontend Developer",
+      "count": 1,
+      "file": "frontend-developer.json"
     },
     {
       "id": "hr-manager",
