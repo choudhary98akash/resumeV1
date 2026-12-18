@@ -1,0 +1,21 @@
+{
+  "profession": "devops-engineer",
+  "category": "pending",
+  "updatedAt": "2026-12-18T23:21:18.259Z",
+  "items": [
+    {
+      "id": "devops-engineer-20261218-2321-020",
+      "profession": "devops-engineer",
+      "role": "DevOps Engineer",
+      "title": "DevOps Engineer - minimal",
+      "layout": "minimal",
+      "thumb": "pending/thumbs/devops-engineer/devops-engineer-20261218-2321-020.svg",
+      "data": "pending/data/devops-engineer/devops-engineer-20261218-2321-020.json",
+      "createdAt": "2026-12-18T23:21:18.259Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-18T23:21:18.259Z"
+    }
+  ]
+}
