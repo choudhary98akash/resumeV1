@@ -1,0 +1,21 @@
+{
+  "profession": "sales-executive",
+  "category": "pending",
+  "updatedAt": "2026-12-19T19:31:01.349Z",
+  "items": [
+    {
+      "id": "sales-executive-20261219-1931-024",
+      "profession": "sales-executive",
+      "role": "Sales Executive",
+      "title": "Sales Executive - sidebar",
+      "layout": "sidebar",
+      "thumb": "pending/thumbs/sales-executive/sales-executive-20261219-1931-024.svg",
+      "data": "pending/data/sales-executive/sales-executive-20261219-1931-024.json",
+      "createdAt": "2026-12-19T19:31:01.349Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-19T19:31:01.348Z"
+    }
+  ]
+}
