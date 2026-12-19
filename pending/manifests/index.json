@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-19T09:55:16.095Z",
+  "updatedAt": "2026-12-19T15:22:44.381Z",
   "professions": [
     {
       "id": "accountant",
@@ -38,6 +38,12 @@
       "label": "DevOps Engineer",
       "count": 1,
       "file": "devops-engineer.json"
+    },
+    {
+      "id": "digital-marketer",
+      "label": "Digital Marketer",
+      "count": 1,
+      "file": "digital-marketer.json"
     },
     {
       "id": "financial-analyst",

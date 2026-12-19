@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-19T15:22:44.370Z",
+  "id": "digital-marketer-20261219-1522-023",
+  "profession": "digital-marketer",
+  "role": "Digital Marketing Specialist",
+  "layout": "split-header",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#BE123C",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Isha Verma",
+    "title": "Digital Marketing Specialist",
+    "summary": "Digital Marketing Specialist with 8+ years of experience driving growth through performance marketing and content strategy. Skilled in campaign optimization, analytics, and lead generation.",
+    "email": "isha.verma@example.com",
+    "phone": "+91 9810312317",
+    "location": "Chennai, India",
+    "linkedin": "https://linkedin.com/in/isha-verma",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "SEO",
+    "Google Ads",
+    "Meta Ads",
+    "Content Marketing",
+    "Google Analytics",
+    "Email Marketing",
+    "Copywriting",
+    "Social Media",
+    "Conversion Optimization",
+    "Campaign Management"
+  ],
+  "experience": [
+    {
+      "role": "Digital Marketing Specialist",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed paid campaigns with monthly budgets of INR 5L+ and improved ROAS by 32%.",
+        "Improved organic traffic by 45% through SEO content and on-page optimization.",
+        "Built email and landing page experiments that increased lead conversion by 18%."
+      ]
+    },
+    {
+      "role": "Junior Digital Marketing Specialist",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Built email and landing page experiments that increased lead conversion by 18%.",
+        "Tracked campaign performance in Google Analytics and delivered actionable weekly reports."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BBA",
+      "institution": "BITS Pilani",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Lead Generation Campaign",
+      "description": "Planned and executed a multi-channel campaign that increased qualified leads.",
+      "tech": [
+        "Google Ads",
+        "Analytics",
+        "Landing Pages"
+      ]
+    }
+  ],
+  "certifications": []
+}
