@@ -1,8 +1,22 @@
 {
   "profession": "hr-manager",
   "category": "pending",
-  "updatedAt": "2026-12-16T17:27:18Z",
+  "updatedAt": "2026-12-19T22:47:33.584Z",
   "items": [
+    {
+      "id": "hr-manager-20261219-2247-025",
+      "profession": "hr-manager",
+      "role": "HR Manager",
+      "title": "HR Manager - compact",
+      "layout": "compact",
+      "thumb": "pending/thumbs/hr-manager/hr-manager-20261219-2247-025.svg",
+      "data": "pending/data/hr-manager/hr-manager-20261219-2247-025.json",
+      "createdAt": "2026-12-19T22:47:33.584Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-19T22:47:33.583Z"
+    },
     {
       "id": "hr-manager-20261216-1454-009",
       "profession": "hr-manager",
