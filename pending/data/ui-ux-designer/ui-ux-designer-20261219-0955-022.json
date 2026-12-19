@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-19T09:55:16.087Z",
+  "id": "ui-ux-designer-20261219-0955-022",
+  "profession": "ui-ux-designer",
+  "role": "UI/UX Designer",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#0F172A",
+    "accent": "#B45309",
+    "muted": "#64748B",
+    "line": "#E2E8F0"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Rohan Kapoor",
+    "title": "UI/UX Designer",
+    "summary": "UI/UX Designer with 7+ years of experience designing intuitive digital products. Skilled in user research, prototyping, and building design systems that balance user needs and business goals.",
+    "email": "rohan.kapoor@example.com",
+    "phone": "+91 9810298738",
+    "location": "Hyderabad, India",
+    "linkedin": "https://linkedin.com/in/rohan-kapoor",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Figma",
+    "User Research",
+    "Wireframing",
+    "Prototyping",
+    "Design Systems",
+    "Usability Testing",
+    "Accessibility",
+    "Interaction Design",
+    "Visual Design",
+    "Information Architecture"
+  ],
+  "experience": [
+    {
+      "role": "UI/UX Designer",
+      "company": "SummitWorks",
+      "location": "Hyderabad, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Designed end-to-end flows for web and mobile products, improving task completion rates by 22%.",
+        "Built a reusable design system that improved design-to-development handoff speed.",
+        "Conducted usability tests and iterated on prototypes based on user feedback."
+      ]
+    },
+    {
+      "role": "Junior UI/UX Designer",
+      "company": "BrightBridge Labs",
+      "location": "Noida, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Conducted usability tests and iterated on prototypes based on user feedback.",
+        "Collaborated with product and engineering teams to ship accessible, consistent interfaces."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "Pune Institute of Technology",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "SaaS Dashboard Redesign",
+      "description": "Redesigned a complex dashboard to improve clarity and reduce user support requests.",
+      "tech": [
+        "Figma",
+        "Prototyping",
+        "Usability Testing"
+      ]
+    }
+  ],
+  "certifications": []
+}
