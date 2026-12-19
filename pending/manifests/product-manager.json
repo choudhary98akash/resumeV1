@@ -1,0 +1,21 @@
+{
+  "profession": "product-manager",
+  "category": "pending",
+  "updatedAt": "2026-12-19T03:57:05.515Z",
+  "items": [
+    {
+      "id": "product-manager-20261219-0357-021",
+      "profession": "product-manager",
+      "role": "Product Manager",
+      "title": "Product Manager - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/product-manager/product-manager-20261219-0357-021.svg",
+      "data": "pending/data/product-manager/product-manager-20261219-0357-021.json",
+      "createdAt": "2026-12-19T03:57:05.515Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-19T03:57:05.514Z"
+    }
+  ]
+}
