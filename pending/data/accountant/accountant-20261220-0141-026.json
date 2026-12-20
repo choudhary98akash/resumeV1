@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-20T01:41:46.641Z",
+  "id": "accountant-20261220-0141-026",
+  "profession": "accountant",
+  "role": "Accountant",
+  "layout": "executive",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Vikram Patel",
+    "title": "Accountant",
+    "summary": "Accountant with 5+ years of experience managing day-to-day accounting, GST/TDS compliance, and financial reporting. Known for accuracy, timely closures, and strong reconciliation practices.",
+    "email": "vikram.patel@example.com",
+    "phone": "+91 9810353054",
+    "location": "Ahmedabad, India",
+    "linkedin": "https://linkedin.com/in/vikram-patel",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Tally Prime",
+    "GST",
+    "TDS",
+    "Reconciliation",
+    "Accounts Payable",
+    "Accounts Receivable",
+    "Financial Reporting",
+    "Excel",
+    "MIS",
+    "Compliance"
+  ],
+  "experience": [
+    {
+      "role": "Accountant",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Managed accounts payable/receivable and monthly reconciliations for 200+ vendor/customer accounts.",
+        "Prepared GST and TDS working data and supported timely statutory filings.",
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%."
+      ]
+    },
+    {
+      "role": "Junior Accountant",
+      "company": "UrbanGrid Solutions",
+      "location": "Mumbai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%.",
+        "Maintained accurate ledger entries in Tally and resolved discrepancies through regular reconciliation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "NIT Trichy",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Reconciliation Process Cleanup",
+      "description": "Standardized reconciliation trackers and reduced pending mismatches.",
+      "tech": [
+        "Tally",
+        "Excel",
+        "GST"
+      ]
+    }
+  ],
+  "certifications": []
+}
