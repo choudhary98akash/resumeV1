@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-20T07:37:34.476Z",
+  "id": "financial-analyst-20261220-0737-027",
+  "profession": "financial-analyst",
+  "role": "Financial Analyst",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FBFCFE",
+    "text": "#1E293B",
+    "accent": "#2563EB",
+    "muted": "#64748B",
+    "line": "#CBD5E1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Ananya Rao",
+    "title": "Financial Analyst",
+    "summary": "Financial Analyst with 6+ years of experience supporting budgeting, forecasting, and management reporting. Skilled in financial modeling and turning numbers into clear business recommendations.",
+    "email": "ananya.rao@example.com",
+    "phone": "+91 9810366633",
+    "location": "Jaipur, India",
+    "linkedin": "https://linkedin.com/in/ananya-rao",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Financial Modeling",
+    "Excel",
+    "Budgeting",
+    "Forecasting",
+    "Variance Analysis",
+    "MIS Reporting",
+    "Power BI",
+    "Valuation Basics",
+    "SQL",
+    "Presentation"
+  ],
+  "experience": [
+    {
+      "role": "Financial Analyst",
+      "company": "PrimeStack Digital",
+      "location": "Jaipur, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Built financial models and forecasts to support quarterly planning and budgeting.",
+        "Prepared variance analysis reports that helped leadership identify cost-saving opportunities.",
+        "Automated MIS reports in Excel/Power BI, reducing manual reporting time by 30%."
+      ]
+    },
+    {
+      "role": "Junior Financial Analyst",
+      "company": "Northstar Technologies",
+      "location": "Delhi, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Automated MIS reports in Excel/Power BI, reducing manual reporting time by 30%.",
+        "Partnered with business teams to track KPIs and improve financial visibility."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "Jadavpur University",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Budget Forecast Model",
+      "description": "Developed a dynamic forecast model for revenue and expense planning.",
+      "tech": [
+        "Excel",
+        "Power BI",
+        "Financial Modeling"
+      ]
+    }
+  ],
+  "certifications": []
+}

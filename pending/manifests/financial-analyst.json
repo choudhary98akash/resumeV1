@@ -1,8 +1,22 @@
 {
   "profession": "financial-analyst",
   "category": "pending",
-  "updatedAt": "2026-12-16T23:23:10.665Z",
+  "updatedAt": "2026-12-20T07:37:34.476Z",
   "items": [
+    {
+      "id": "financial-analyst-20261220-0737-027",
+      "profession": "financial-analyst",
+      "role": "Financial Analyst",
+      "title": "Financial Analyst - minimal",
+      "layout": "minimal",
+      "thumb": "pending/thumbs/financial-analyst/financial-analyst-20261220-0737-027.svg",
+      "data": "pending/data/financial-analyst/financial-analyst-20261220-0737-027.json",
+      "createdAt": "2026-12-20T07:37:34.476Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-20T07:37:34.476Z"
+    },
     {
       "id": "financial-analyst-20261216-2323-011",
       "profession": "financial-analyst",
