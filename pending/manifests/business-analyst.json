@@ -1,8 +1,22 @@
 {
   "profession": "business-analyst",
   "category": "pending",
-  "updatedAt": "2026-12-17T09:12:57.313Z",
+  "updatedAt": "2026-12-20T14:05:09.312Z",
   "items": [
+    {
+      "id": "business-analyst-20261220-1405-028",
+      "profession": "business-analyst",
+      "role": "Business Analyst",
+      "title": "Business Analyst - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/business-analyst/business-analyst-20261220-1405-028.svg",
+      "data": "pending/data/business-analyst/business-analyst-20261220-1405-028.json",
+      "createdAt": "2026-12-20T14:05:09.312Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-20T14:05:09.311Z"
+    },
     {
       "id": "business-analyst-20261217-0912-012",
       "profession": "business-analyst",

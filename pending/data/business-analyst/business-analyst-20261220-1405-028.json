@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-20T14:05:09.311Z",
+  "id": "business-analyst-20261220-1405-028",
+  "profession": "business-analyst",
+  "role": "Business Analyst",
+  "layout": "ats-classic",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#18181B",
+    "accent": "#166534",
+    "muted": "#71717A",
+    "line": "#D4D4D8"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Aditya Nair",
+    "title": "Business Analyst",
+    "summary": "Business Analyst with 7+ years of experience bridging business and technology teams. Skilled in requirement gathering, process mapping, and delivering clear documentation for successful product delivery.",
+    "email": "aditya.nair@example.com",
+    "phone": "+91 9810380212",
+    "location": "Bengaluru, India",
+    "linkedin": "https://linkedin.com/in/aditya-nair",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Requirements Gathering",
+    "BRD/FRD",
+    "SQL",
+    "Process Mapping",
+    "Stakeholder Management",
+    "Jira",
+    "UAT",
+    "Agile",
+    "Data Analysis",
+    "Documentation"
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst",
+      "company": "Crescent Infotech",
+      "location": "Bengaluru, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Gathered and documented business requirements for projects impacting 5+ internal teams.",
+        "Created process maps and user stories that improved development clarity and reduced rework.",
+        "Coordinated UAT and tracked issues to ensure smooth feature releases."
+      ]
+    },
+    {
+      "role": "Junior Business Analyst",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Coordinated UAT and tracked issues to ensure smooth feature releases.",
+        "Used SQL and reports to validate business data and support decision-making."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "SRM Institute of Science and Technology",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Workflow Automation Requirement",
+      "description": "Documented requirements for an internal workflow automation initiative.",
+      "tech": [
+        "Jira",
+        "SQL",
+        "Process Mapping"
+      ]
+    }
+  ],
+  "certifications": []
+}
