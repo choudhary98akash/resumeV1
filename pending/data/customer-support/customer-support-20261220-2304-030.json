@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-20T23:04:29.689Z",
+  "id": "customer-support-20261220-2304-030",
+  "profession": "customer-support",
+  "role": "Customer Support Specialist",
+  "layout": "split-header",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#0F172A",
+    "accent": "#B45309",
+    "muted": "#64748B",
+    "line": "#E2E8F0"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Siddharth Iyer",
+    "title": "Customer Support Specialist",
+    "summary": "Customer Support Specialist with 3+ years of experience resolving customer issues and delivering high-quality support. Skilled in ticket management, communication, and maintaining SLA performance.",
+    "email": "siddharth.iyer@example.com",
+    "phone": "+91 9810407370",
+    "location": "Delhi, India",
+    "linkedin": "https://linkedin.com/in/siddharth-iyer",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Customer Support",
+    "Ticketing Systems",
+    "CRM",
+    "Communication",
+    "Issue Resolution",
+    "SLA Management",
+    "Escalation Handling",
+    "Documentation",
+    "Product Knowledge",
+    "Empathy"
+  ],
+  "experience": [
+    {
+      "role": "Customer Support Specialist",
+      "company": "Northstar Technologies",
+      "location": "Delhi, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Resolved 40+ customer tickets daily while maintaining a 95%+ CSAT score.",
+        "Handled escalations and coordinated with product teams for faster issue resolution.",
+        "Documented common issues and solutions, improving team response consistency."
+      ]
+    },
+    {
+      "role": "Junior Customer Support Specialist",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Documented common issues and solutions, improving team response consistency.",
+        "Maintained SLA compliance and improved first-response time through better triage."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BBA",
+      "institution": "Delhi Technological University",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Support Knowledge Base",
+      "description": "Contributed help articles that reduced repeat tickets for common issues.",
+      "tech": [
+        "CRM",
+        "Documentation",
+        "Support Ops"
+      ]
+    }
+  ],
+  "certifications": []
+}
