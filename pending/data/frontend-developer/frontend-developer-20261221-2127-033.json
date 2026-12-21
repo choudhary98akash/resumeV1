@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-21T21:27:33.796Z",
+  "id": "frontend-developer-20261221-2127-033",
+  "profession": "frontend-developer",
+  "role": "Frontend Developer",
+  "layout": "executive",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#0F766E",
+    "muted": "#6B7280",
+    "line": "#D1D5DB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Sneha Kulkarni",
+    "title": "Frontend Developer",
+    "summary": "Frontend Developer with 6+ years of experience creating responsive, accessible web interfaces. Strong at turning design systems into reusable components and improving page performance and usability.",
+    "email": "sneha.kulkarni@example.com",
+    "phone": "+91 9810448107",
+    "location": "Chennai, India",
+    "linkedin": "https://linkedin.com/in/sneha-kulkarni",
+    "github": "https://github.com/sneha33",
+    "website": ""
+  },
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "Responsive Design",
+    "Accessibility",
+    "Figma",
+    "REST APIs",
+    "Performance Optimization"
+  ],
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Developed reusable React components that reduced UI development time by 30% across projects.",
+        "Improved Core Web Vitals by optimizing bundle size and rendering, increasing Lighthouse performance to 95+.",
+        "Implemented accessible UI patterns (WCAG AA) across key customer flows."
+      ]
+    },
+    {
+      "role": "Junior Frontend Developer",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Implemented accessible UI patterns (WCAG AA) across key customer flows.",
+        "Worked closely with designers to deliver pixel-accurate, responsive interfaces for mobile and desktop."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "BITS Pilani",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Component Library",
+      "description": "Created a reusable UI component library to standardize product interfaces.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Storybook"
+      ]
+    }
+  ],
+  "certifications": []
+}
