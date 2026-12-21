@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-21T04:04:06.048Z",
+  "id": "project-manager-20261221-0404-031",
+  "profession": "project-manager",
+  "role": "Project Manager",
+  "layout": "sidebar",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#BE123C",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Meera Joshi",
+    "title": "Project Manager",
+    "summary": "Project Manager with 4+ years of experience delivering technology and business projects on time and within scope. Strong at stakeholder communication, planning, and risk management.",
+    "email": "meera.joshi@example.com",
+    "phone": "+91 9810420949",
+    "location": "Pune, India",
+    "linkedin": "https://linkedin.com/in/meera-joshi",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Project Planning",
+    "Agile",
+    "Scrum",
+    "Risk Management",
+    "Stakeholder Management",
+    "Jira",
+    "Budget Tracking",
+    "Resource Planning",
+    "Communication",
+    "Delivery"
+  ],
+  "experience": [
+    {
+      "role": "Project Manager",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed cross-functional projects with 8-15 member teams from planning to delivery.",
+        "Improved on-time delivery by 20% through better sprint planning and risk tracking.",
+        "Coordinated stakeholders, vendors, and engineering teams with clear status reporting."
+      ]
+    },
+    {
+      "role": "Junior Project Manager",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Coordinated stakeholders, vendors, and engineering teams with clear status reporting.",
+        "Tracked project budgets, milestones, and dependencies using Jira and weekly reviews."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. in Information Technology",
+      "institution": "Mumbai University",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Product Launch Program",
+      "description": "Managed a multi-team launch plan with clear milestones and risk controls.",
+      "tech": [
+        "Jira",
+        "Agile",
+        "Reporting"
+      ]
+    }
+  ],
+  "certifications": []
+}
