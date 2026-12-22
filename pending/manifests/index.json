@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-22T03:00:42.137Z",
+  "updatedAt": "2026-12-22T10:59:50.182Z",
   "professions": [
     {
       "id": "accountant",
@@ -30,7 +30,7 @@
     {
       "id": "data-analyst",
       "label": "Data Analyst",
-      "count": 1,
+      "count": 2,
       "file": "data-analyst.json"
     },
     {
