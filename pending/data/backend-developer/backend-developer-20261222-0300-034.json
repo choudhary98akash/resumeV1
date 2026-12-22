@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-22T03:00:42.125Z",
+  "id": "backend-developer-20261222-0300-034",
+  "profession": "backend-developer",
+  "role": "Backend Developer",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Rahul Bansal",
+    "title": "Backend Developer",
+    "summary": "Backend Developer with 7+ years of experience designing APIs and data models for high-traffic applications. Focused on reliability, security, and performance in production systems.",
+    "email": "rahul.bansal@example.com",
+    "phone": "+91 9810461686",
+    "location": "Gurugram, India",
+    "linkedin": "https://linkedin.com/in/rahul-bansal",
+    "github": "https://github.com/rahul34",
+    "website": ""
+  },
+  "skills": [
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "MongoDB",
+    "REST APIs",
+    "Redis",
+    "Docker",
+    "AWS",
+    "Security",
+    "Testing"
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Designed REST APIs serving 1M+ requests per month with consistent response times.",
+        "Optimized database indexes and queries, cutting slow query incidents by 40%.",
+        "Implemented authentication, input validation, and logging to strengthen application security."
+      ]
+    },
+    {
+      "role": "Junior Backend Developer",
+      "company": "PrimeStack Digital",
+      "location": "Jaipur, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Implemented authentication, input validation, and logging to strengthen application security.",
+        "Containerized services with Docker and improved deployment consistency across environments."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "Anna University",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "API Gateway Service",
+      "description": "Built a secure API layer for authentication, rate limiting, and request routing.",
+      "tech": [
+        "Node.js",
+        "Redis",
+        "Docker"
+      ]
+    }
+  ],
+  "certifications": []
+}
