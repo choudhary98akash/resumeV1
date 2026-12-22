@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-22T17:56:17.734Z",
+  "id": "devops-engineer-20261222-1756-036",
+  "profession": "devops-engineer",
+  "role": "DevOps Engineer",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#18181B",
+    "accent": "#166534",
+    "muted": "#71717A",
+    "line": "#D4D4D8"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Nikhil Shah",
+    "title": "DevOps Engineer",
+    "summary": "DevOps Engineer with 3+ years of experience automating infrastructure and CI/CD pipelines. Focused on reliable deployments, observability, and cost-efficient cloud operations.",
+    "email": "nikhil.shah@example.com",
+    "phone": "+91 9810488844",
+    "location": "Ahmedabad, India",
+    "linkedin": "https://linkedin.com/in/nikhil-shah",
+    "github": "https://github.com/nikhil36",
+    "website": ""
+  },
+  "skills": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Terraform",
+    "Linux",
+    "Monitoring",
+    "GitHub Actions",
+    "Bash",
+    "Networking"
+  ],
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Built CI/CD pipelines that reduced deployment time from 45 minutes to 10 minutes.",
+        "Managed cloud infrastructure on AWS and improved system uptime to 99.9%.",
+        "Implemented monitoring and alerts that reduced incident response time by 30%."
+      ]
+    },
+    {
+      "role": "Junior DevOps Engineer",
+      "company": "UrbanGrid Solutions",
+      "location": "Mumbai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Implemented monitoring and alerts that reduced incident response time by 30%.",
+        "Automated infrastructure provisioning with Terraform, reducing manual setup errors."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "NIT Trichy",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "CI/CD Pipeline Automation",
+      "description": "Automated build, test, and deployment workflows for multi-service applications.",
+      "tech": [
+        "GitHub Actions",
+        "Docker",
+        "AWS"
+      ]
+    }
+  ],
+  "certifications": []
+}
