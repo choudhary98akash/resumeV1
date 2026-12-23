@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-23T23:40:02.200Z",
+  "id": "hr-manager-20261223-2340-041",
+  "profession": "hr-manager",
+  "role": "HR Manager",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#0F766E",
+    "muted": "#6B7280",
+    "line": "#D1D5DB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Diya Sharma",
+    "title": "HR Manager",
+    "summary": "HR Manager with 8+ years of experience managing recruitment and people operations. Skilled in building hiring pipelines, improving employee experience, and supporting compliant HR processes.",
+    "email": "diya.sharma@example.com",
+    "phone": "+91 9810556739",
+    "location": "Pune, India",
+    "linkedin": "https://linkedin.com/in/diya-sharma",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Recruitment",
+    "Onboarding",
+    "HR Operations",
+    "Employee Relations",
+    "Performance Management",
+    "HRMS",
+    "Payroll Coordination",
+    "Policy Implementation",
+    "Training",
+    "Compliance"
+  ],
+  "experience": [
+    {
+      "role": "HR Manager",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed end-to-end recruitment for technical and non-technical roles, reducing time-to-hire by 25%.",
+        "Improved onboarding processes, increasing new hire satisfaction scores.",
+        "Handled employee relations and HR operations for a team of 150+ employees."
+      ]
+    },
+    {
+      "role": "Junior HR Manager",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Handled employee relations and HR operations for a team of 150+ employees.",
+        "Coordinated performance review cycles and supported managers with policy implementation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "Mumbai University",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hiring Process Improvement",
+      "description": "Standardized interview scorecards and hiring workflows across departments.",
+      "tech": [
+        "HRMS",
+        "ATS",
+        "Process Documentation"
+      ]
+    }
+  ],
+  "certifications": []
+}
