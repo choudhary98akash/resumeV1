@@ -1,8 +1,22 @@
 {
   "profession": "digital-marketer",
   "category": "pending",
-  "updatedAt": "2026-12-19T15:22:44.371Z",
+  "updatedAt": "2026-12-23T11:11:20.043Z",
   "items": [
+    {
+      "id": "digital-marketer-20261223-1111-039",
+      "profession": "digital-marketer",
+      "role": "Digital Marketing Specialist",
+      "title": "Digital Marketing Specialist - compact",
+      "layout": "compact",
+      "thumb": "pending/thumbs/digital-marketer/digital-marketer-20261223-1111-039.svg",
+      "data": "pending/data/digital-marketer/digital-marketer-20261223-1111-039.json",
+      "createdAt": "2026-12-23T11:11:20.043Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-23T11:11:20.042Z"
+    },
     {
       "id": "digital-marketer-20261219-1522-023",
       "profession": "digital-marketer",

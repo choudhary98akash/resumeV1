@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-23T03:06:08.338Z",
+  "updatedAt": "2026-12-23T11:11:20.050Z",
   "professions": [
     {
       "id": "accountant",
@@ -42,7 +42,7 @@
     {
       "id": "digital-marketer",
       "label": "Digital Marketer",
-      "count": 1,
+      "count": 2,
       "file": "digital-marketer.json"
     },
     {
