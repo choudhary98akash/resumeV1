@@ -1,8 +1,22 @@
 {
   "profession": "accountant",
   "category": "pending",
-  "updatedAt": "2026-12-20T01:41:46.641Z",
+  "updatedAt": "2026-12-24T04:57:44.419Z",
   "items": [
+    {
+      "id": "accountant-20261224-0457-042",
+      "profession": "accountant",
+      "role": "Accountant",
+      "title": "Accountant - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/accountant/accountant-20261224-0457-042.svg",
+      "data": "pending/data/accountant/accountant-20261224-0457-042.json",
+      "createdAt": "2026-12-24T04:57:44.419Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-24T04:57:44.418Z"
+    },
     {
       "id": "accountant-20261220-0141-026",
       "profession": "accountant",
