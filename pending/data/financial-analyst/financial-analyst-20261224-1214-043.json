@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-24T12:14:30.660Z",
+  "id": "financial-analyst-20261224-1214-043",
+  "profession": "financial-analyst",
+  "role": "Financial Analyst",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FBFCFE",
+    "text": "#1E293B",
+    "accent": "#2563EB",
+    "muted": "#64748B",
+    "line": "#CBD5E1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Isha Verma",
+    "title": "Financial Analyst",
+    "summary": "Financial Analyst with 4+ years of experience supporting budgeting, forecasting, and management reporting. Skilled in financial modeling and turning numbers into clear business recommendations.",
+    "email": "isha.verma@example.com",
+    "phone": "+91 9810583897",
+    "location": "Chennai, India",
+    "linkedin": "https://linkedin.com/in/isha-verma",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Financial Modeling",
+    "Excel",
+    "Budgeting",
+    "Forecasting",
+    "Variance Analysis",
+    "MIS Reporting",
+    "Power BI",
+    "Valuation Basics",
+    "SQL",
+    "Presentation"
+  ],
+  "experience": [
+    {
+      "role": "Financial Analyst",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Built financial models and forecasts to support quarterly planning and budgeting.",
+        "Prepared variance analysis reports that helped leadership identify cost-saving opportunities.",
+        "Automated MIS reports in Excel/Power BI, reducing manual reporting time by 30%."
+      ]
+    },
+    {
+      "role": "Junior Financial Analyst",
+      "company": "Oakridge Services",
+      "location": "Ahmedabad, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Automated MIS reports in Excel/Power BI, reducing manual reporting time by 30%.",
+        "Partnered with business teams to track KPIs and improve financial visibility."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "BITS Pilani",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Budget Forecast Model",
+      "description": "Developed a dynamic forecast model for revenue and expense planning.",
+      "tech": [
+        "Excel",
+        "Power BI",
+        "Financial Modeling"
+      ]
+    }
+  ],
+  "certifications": []
+}
