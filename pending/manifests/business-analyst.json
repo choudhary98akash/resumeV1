@@ -1,8 +1,22 @@
 {
   "profession": "business-analyst",
   "category": "pending",
-  "updatedAt": "2026-12-20T14:05:09.312Z",
+  "updatedAt": "2026-12-24T19:25:03.747Z",
   "items": [
+    {
+      "id": "business-analyst-20261224-1925-044",
+      "profession": "business-analyst",
+      "role": "Business Analyst",
+      "title": "Business Analyst - split header",
+      "layout": "split-header",
+      "thumb": "pending/thumbs/business-analyst/business-analyst-20261224-1925-044.svg",
+      "data": "pending/data/business-analyst/business-analyst-20261224-1925-044.json",
+      "createdAt": "2026-12-24T19:25:03.747Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-24T19:25:03.747Z"
+    },
     {
       "id": "business-analyst-20261220-1405-028",
       "profession": "business-analyst",
