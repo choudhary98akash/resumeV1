@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-25T11:56:47.104Z",
+  "updatedAt": "2026-12-25T18:29:28.523Z",
   "professions": [
     {
       "id": "accountant",
@@ -90,7 +90,7 @@
     {
       "id": "software-engineer",
       "label": "Software Engineer",
-      "count": 2,
+      "count": 3,
       "file": "software-engineer.json"
     },
     {

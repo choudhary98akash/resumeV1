@@ -1,8 +1,22 @@
 {
   "profession": "software-engineer",
   "category": "pending",
-  "updatedAt": "2026-12-21T12:36:43.969Z",
+  "updatedAt": "2026-12-25T18:29:28.513Z",
   "items": [
+    {
+      "id": "software-engineer-20261225-1829-048",
+      "profession": "software-engineer",
+      "role": "Software Engineer",
+      "title": "Software Engineer - minimal",
+      "layout": "minimal",
+      "thumb": "pending/thumbs/software-engineer/software-engineer-20261225-1829-048.svg",
+      "data": "pending/data/software-engineer/software-engineer-20261225-1829-048.json",
+      "createdAt": "2026-12-25T18:29:28.513Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-25T18:29:28.512Z"
+    },
     {
       "id": "software-engineer-20261221-1236-032",
       "profession": "software-engineer",

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-25T18:29:28.512Z",
+  "id": "software-engineer-20261225-1829-048",
+  "profession": "software-engineer",
+  "role": "Software Engineer",
+  "layout": "minimal",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#1F4B99",
+    "muted": "#6B7280",
+    "line": "#D1D5DB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Aditya Nair",
+    "title": "Software Engineer",
+    "summary": "Software Engineer with 3+ years of experience building scalable web applications and reliable backend services. Skilled in translating product requirements into clean, maintainable code and improving performance across the stack.",
+    "email": "aditya.nair@example.com",
+    "phone": "+91 9810651792",
+    "location": "Bengaluru, India",
+    "linkedin": "https://linkedin.com/in/aditya-nair",
+    "github": "https://github.com/aditya48",
+    "website": ""
+  },
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "REST APIs",
+    "SQL",
+    "Git",
+    "AWS",
+    "Unit Testing",
+    "System Design"
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Crescent Infotech",
+      "location": "Bengaluru, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Built and maintained product features used by 50,000+ monthly users using React and Node.js.",
+        "Reduced API response time by 35% by optimizing SQL queries and introducing caching.",
+        "Collaborated with product and QA teams to deliver 20+ releases on schedule with low defect rates."
+      ]
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Collaborated with product and QA teams to deliver 20+ releases on schedule with low defect rates.",
+        "Wrote unit and integration tests that improved release confidence and reduced regression issues by 25%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "institution": "SRM Institute of Science and Technology",
+      "year": "2018",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Operations Dashboard",
+      "description": "Built a dashboard to track KPIs and operational metrics for internal teams.",
+      "tech": [
+        "React",
+        "Node.js",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "certifications": []
+}
