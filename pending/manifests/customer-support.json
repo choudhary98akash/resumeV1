@@ -1,8 +1,22 @@
 {
   "profession": "customer-support",
   "category": "pending",
-  "updatedAt": "2026-12-20T23:04:29.690Z",
+  "updatedAt": "2026-12-25T04:45:13.188Z",
   "items": [
+    {
+      "id": "customer-support-20261225-0445-046",
+      "profession": "customer-support",
+      "role": "Customer Support Specialist",
+      "title": "Customer Support Specialist - compact",
+      "layout": "compact",
+      "thumb": "pending/thumbs/customer-support/customer-support-20261225-0445-046.svg",
+      "data": "pending/data/customer-support/customer-support-20261225-0445-046.json",
+      "createdAt": "2026-12-25T04:45:13.188Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-25T04:45:13.188Z"
+    },
     {
       "id": "customer-support-20261220-2304-030",
       "profession": "customer-support",
