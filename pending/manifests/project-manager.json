@@ -1,8 +1,22 @@
 {
   "profession": "project-manager",
   "category": "pending",
-  "updatedAt": "2026-12-21T04:04:06.048Z",
+  "updatedAt": "2026-12-25T11:56:47.094Z",
   "items": [
+    {
+      "id": "project-manager-20261225-1156-047",
+      "profession": "project-manager",
+      "role": "Project Manager",
+      "title": "Project Manager - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/project-manager/project-manager-20261225-1156-047.svg",
+      "data": "pending/data/project-manager/project-manager-20261225-1156-047.json",
+      "createdAt": "2026-12-25T11:56:47.094Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-25T11:56:47.093Z"
+    },
     {
       "id": "project-manager-20261221-0404-031",
       "profession": "project-manager",
