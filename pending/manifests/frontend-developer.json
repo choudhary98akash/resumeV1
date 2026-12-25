@@ -1,8 +1,22 @@
 {
   "profession": "frontend-developer",
   "category": "pending",
-  "updatedAt": "2026-12-21T21:27:33.797Z",
+  "updatedAt": "2026-12-25T23:17:54.278Z",
   "items": [
+    {
+      "id": "frontend-developer-20261225-2317-049",
+      "profession": "frontend-developer",
+      "role": "Frontend Developer",
+      "title": "Frontend Developer - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/frontend-developer/frontend-developer-20261225-2317-049.svg",
+      "data": "pending/data/frontend-developer/frontend-developer-20261225-2317-049.json",
+      "createdAt": "2026-12-25T23:17:54.278Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-25T23:17:54.277Z"
+    },
     {
       "id": "frontend-developer-20261221-2127-033",
       "profession": "frontend-developer",
