@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-26T11:27:04.886Z",
+  "id": "data-analyst-20261226-1127-051",
+  "profession": "data-analyst",
+  "role": "Data Analyst",
+  "layout": "split-header",
+  "palette": {
+    "bg": "#FBFCFE",
+    "text": "#1E293B",
+    "accent": "#2563EB",
+    "muted": "#64748B",
+    "line": "#CBD5E1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Meera Joshi",
+    "title": "Data Analyst",
+    "summary": "Data Analyst with 6+ years of experience turning raw data into actionable business insights. Skilled in SQL, dashboards, and stakeholder reporting to support data-driven decisions.",
+    "email": "meera.joshi@example.com",
+    "phone": "+91 9810692529",
+    "location": "Pune, India",
+    "linkedin": "https://linkedin.com/in/meera-joshi",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Python",
+    "Data Cleaning",
+    "Dashboarding",
+    "A/B Testing",
+    "Statistics",
+    "Reporting",
+    "Stakeholder Management"
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Built Power BI dashboards that reduced weekly reporting effort by 10 hours.",
+        "Analyzed customer and sales data to identify trends that supported a 12% revenue increase.",
+        "Wrote SQL queries and automated data checks to improve report accuracy."
+      ]
+    },
+    {
+      "role": "Junior Data Analyst",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Wrote SQL queries and automated data checks to improve report accuracy.",
+        "Presented insights to business stakeholders and translated requirements into clear metrics."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BBA",
+      "institution": "Mumbai University",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Sales Performance Dashboard",
+      "description": "Created an interactive dashboard tracking revenue, conversion, and regional performance.",
+      "tech": [
+        "SQL",
+        "Power BI",
+        "Excel"
+      ]
+    }
+  ],
+  "certifications": []
+}
