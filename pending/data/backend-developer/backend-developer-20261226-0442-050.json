@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-26T04:42:12.453Z",
+  "id": "backend-developer-20261226-0442-050",
+  "profession": "backend-developer",
+  "role": "Backend Developer",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Siddharth Iyer",
+    "title": "Backend Developer",
+    "summary": "Backend Developer with 5+ years of experience designing APIs and data models for high-traffic applications. Focused on reliability, security, and performance in production systems.",
+    "email": "siddharth.iyer@example.com",
+    "phone": "+91 9810678950",
+    "location": "Delhi, India",
+    "linkedin": "https://linkedin.com/in/siddharth-iyer",
+    "github": "https://github.com/siddharth50",
+    "website": ""
+  },
+  "skills": [
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "MongoDB",
+    "REST APIs",
+    "Redis",
+    "Docker",
+    "AWS",
+    "Security",
+    "Testing"
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Northstar Technologies",
+      "location": "Delhi, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Designed REST APIs serving 1M+ requests per month with consistent response times.",
+        "Optimized database indexes and queries, cutting slow query incidents by 40%.",
+        "Implemented authentication, input validation, and logging to strengthen application security."
+      ]
+    },
+    {
+      "role": "Junior Backend Developer",
+      "company": "Vertex Systems",
+      "location": "Chennai, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Implemented authentication, input validation, and logging to strengthen application security.",
+        "Containerized services with Docker and improved deployment consistency across environments."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "Delhi Technological University",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "API Gateway Service",
+      "description": "Built a secure API layer for authentication, rate limiting, and request routing.",
+      "tech": [
+        "Node.js",
+        "Redis",
+        "Docker"
+      ]
+    }
+  ],
+  "certifications": []
+}
