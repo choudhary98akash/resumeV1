@@ -1,8 +1,22 @@
 {
   "profession": "ui-ux-designer",
   "category": "pending",
-  "updatedAt": "2026-12-23T03:06:08.328Z",
+  "updatedAt": "2026-12-27T01:12:08.251Z",
   "items": [
+    {
+      "id": "ui-ux-designer-20261227-0112-054",
+      "profession": "ui-ux-designer",
+      "role": "UI/UX Designer",
+      "title": "UI/UX Designer - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/ui-ux-designer/ui-ux-designer-20261227-0112-054.svg",
+      "data": "pending/data/ui-ux-designer/ui-ux-designer-20261227-0112-054.json",
+      "createdAt": "2026-12-27T01:12:08.251Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-27T01:12:08.250Z"
+    },
     {
       "id": "ui-ux-designer-20261223-0306-038",
       "profession": "ui-ux-designer",

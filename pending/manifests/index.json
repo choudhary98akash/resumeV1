@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-26T21:24:53.090Z",
+  "updatedAt": "2026-12-27T01:12:08.262Z",
   "professions": [
     {
       "id": "accountant",
@@ -96,7 +96,7 @@
     {
       "id": "ui-ux-designer",
       "label": "UI/UX Designer",
-      "count": 2,
+      "count": 3,
       "file": "ui-ux-designer.json"
     }
   ]
