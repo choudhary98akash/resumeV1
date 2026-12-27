@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-27T20:22:59.480Z",
+  "id": "hr-manager-20261227-2022-057",
+  "profession": "hr-manager",
+  "role": "HR Manager",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#0F766E",
+    "muted": "#6B7280",
+    "line": "#D1D5DB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Kavya Menon",
+    "title": "HR Manager",
+    "summary": "HR Manager with 6+ years of experience managing recruitment and people operations. Skilled in building hiring pipelines, improving employee experience, and supporting compliant HR processes.",
+    "email": "kavya.menon@example.com",
+    "phone": "+91 9810774003",
+    "location": "Jaipur, India",
+    "linkedin": "https://linkedin.com/in/kavya-menon",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Recruitment",
+    "Onboarding",
+    "HR Operations",
+    "Employee Relations",
+    "Performance Management",
+    "HRMS",
+    "Payroll Coordination",
+    "Policy Implementation",
+    "Training",
+    "Compliance"
+  ],
+  "experience": [
+    {
+      "role": "HR Manager",
+      "company": "PrimeStack Digital",
+      "location": "Jaipur, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed end-to-end recruitment for technical and non-technical roles, reducing time-to-hire by 25%.",
+        "Improved onboarding processes, increasing new hire satisfaction scores.",
+        "Handled employee relations and HR operations for a team of 150+ employees."
+      ]
+    },
+    {
+      "role": "Junior HR Manager",
+      "company": "Northstar Technologies",
+      "location": "Delhi, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Handled employee relations and HR operations for a team of 150+ employees.",
+        "Coordinated performance review cycles and supported managers with policy implementation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "Jadavpur University",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hiring Process Improvement",
+      "description": "Standardized interview scorecards and hiring workflows across departments.",
+      "tech": [
+        "HRMS",
+        "ATS",
+        "Process Documentation"
+      ]
+    }
+  ],
+  "certifications": []
+}
