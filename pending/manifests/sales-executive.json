@@ -1,8 +1,22 @@
 {
   "profession": "sales-executive",
   "category": "pending",
-  "updatedAt": "2026-12-23T18:41:08.965Z",
+  "updatedAt": "2026-12-27T15:52:28.309Z",
   "items": [
+    {
+      "id": "sales-executive-20261227-1552-056",
+      "profession": "sales-executive",
+      "role": "Sales Executive",
+      "title": "Sales Executive - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/sales-executive/sales-executive-20261227-1552-056.svg",
+      "data": "pending/data/sales-executive/sales-executive-20261227-1552-056.json",
+      "createdAt": "2026-12-27T15:52:28.309Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-27T15:52:28.308Z"
+    },
     {
       "id": "sales-executive-20261223-1841-040",
       "profession": "sales-executive",
