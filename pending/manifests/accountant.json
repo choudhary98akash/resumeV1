@@ -1,8 +1,22 @@
 {
   "profession": "accountant",
   "category": "pending",
-  "updatedAt": "2026-12-24T04:57:44.419Z",
+  "updatedAt": "2026-12-28T00:36:24.654Z",
   "items": [
+    {
+      "id": "accountant-20261228-0036-058",
+      "profession": "accountant",
+      "role": "Accountant",
+      "title": "Accountant - split header",
+      "layout": "split-header",
+      "thumb": "pending/thumbs/accountant/accountant-20261228-0036-058.svg",
+      "data": "pending/data/accountant/accountant-20261228-0036-058.json",
+      "createdAt": "2026-12-28T00:36:24.654Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-28T00:36:24.653Z"
+    },
     {
       "id": "accountant-20261224-0457-042",
       "profession": "accountant",
