@@ -1,8 +1,22 @@
 {
   "profession": "operations-manager",
   "category": "pending",
-  "updatedAt": "2026-12-24T23:54:41.723Z",
+  "updatedAt": "2026-12-29T02:10:02.956Z",
   "items": [
+    {
+      "id": "operations-manager-20261229-0210-061",
+      "profession": "operations-manager",
+      "role": "Operations Manager",
+      "title": "Operations Manager - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/operations-manager/operations-manager-20261229-0210-061.svg",
+      "data": "pending/data/operations-manager/operations-manager-20261229-0210-061.json",
+      "createdAt": "2026-12-29T02:10:02.956Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-29T02:10:02.955Z"
+    },
     {
       "id": "operations-manager-20261224-2354-045",
       "profession": "operations-manager",

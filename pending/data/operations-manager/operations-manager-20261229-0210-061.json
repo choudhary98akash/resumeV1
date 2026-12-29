@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-29T02:10:02.955Z",
+  "id": "operations-manager-20261229-0210-061",
+  "profession": "operations-manager",
+  "role": "Operations Manager",
+  "layout": "executive",
+  "palette": {
+    "bg": "#FCFCFD",
+    "text": "#111827",
+    "accent": "#9333EA",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Diya Sharma",
+    "title": "Operations Manager",
+    "summary": "Operations Manager with 4+ years of experience improving processes and managing day-to-day business operations. Strong at team coordination, vendor management, and cost control.",
+    "email": "diya.sharma@example.com",
+    "phone": "+91 9810828319",
+    "location": "Pune, India",
+    "linkedin": "https://linkedin.com/in/diya-sharma",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Operations Management",
+    "Process Improvement",
+    "Vendor Management",
+    "Team Leadership",
+    "SOPs",
+    "Inventory",
+    "Reporting",
+    "Cost Control",
+    "Logistics",
+    "Quality"
+  ],
+  "experience": [
+    {
+      "role": "Operations Manager",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed daily operations and improved process adherence across teams.",
+        "Reduced operational delays by 18% by implementing SOPs and tracking dashboards.",
+        "Coordinated with vendors and internal stakeholders to improve service delivery timelines."
+      ]
+    },
+    {
+      "role": "Junior Operations Manager",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Coordinated with vendors and internal stakeholders to improve service delivery timelines.",
+        "Led a team of 12+ and monitored KPIs to ensure quality and efficiency."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Statistics",
+      "institution": "Mumbai University",
+      "year": "2017",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "SOP Implementation",
+      "description": "Created SOPs and checklists to standardize operations and reduce errors.",
+      "tech": [
+        "Operations",
+        "Reporting",
+        "SOPs"
+      ]
+    }
+  ],
+  "certifications": []
+}
