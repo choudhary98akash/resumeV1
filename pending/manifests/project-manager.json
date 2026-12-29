@@ -1,8 +1,22 @@
 {
   "profession": "project-manager",
   "category": "pending",
-  "updatedAt": "2026-12-25T11:56:47.094Z",
+  "updatedAt": "2026-12-29T18:31:10.253Z",
   "items": [
+    {
+      "id": "project-manager-20261229-1831-063",
+      "profession": "project-manager",
+      "role": "Project Manager",
+      "title": "Project Manager - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/project-manager/project-manager-20261229-1831-063.svg",
+      "data": "pending/data/project-manager/project-manager-20261229-1831-063.json",
+      "createdAt": "2026-12-29T18:31:10.253Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-29T18:31:10.252Z"
+    },
     {
       "id": "project-manager-20261225-1156-047",
       "profession": "project-manager",

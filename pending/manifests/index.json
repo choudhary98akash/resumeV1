@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-29T10:27:43.874Z",
+  "updatedAt": "2026-12-29T18:31:10.264Z",
   "professions": [
     {
       "id": "accountant",
@@ -78,7 +78,7 @@
     {
       "id": "project-manager",
       "label": "Project Manager",
-      "count": 3,
+      "count": 4,
       "file": "project-manager.json"
     },
     {
