@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-30T07:37:46.630Z",
+  "updatedAt": "2026-12-30T15:47:08.189Z",
   "professions": [
     {
       "id": "accountant",
@@ -12,7 +12,7 @@
     {
       "id": "backend-developer",
       "label": "Backend Developer",
-      "count": 3,
+      "count": 4,
       "file": "backend-developer.json"
     },
     {

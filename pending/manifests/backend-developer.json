@@ -1,8 +1,22 @@
 {
   "profession": "backend-developer",
   "category": "pending",
-  "updatedAt": "2026-12-26T04:42:12.454Z",
+  "updatedAt": "2026-12-30T15:47:08.180Z",
   "items": [
+    {
+      "id": "backend-developer-20261230-1547-066",
+      "profession": "backend-developer",
+      "role": "Backend Developer",
+      "title": "Backend Developer - sidebar",
+      "layout": "sidebar",
+      "thumb": "pending/thumbs/backend-developer/backend-developer-20261230-1547-066.svg",
+      "data": "pending/data/backend-developer/backend-developer-20261230-1547-066.json",
+      "createdAt": "2026-12-30T15:47:08.180Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-30T15:47:08.179Z"
+    },
     {
       "id": "backend-developer-20261226-0442-050",
       "profession": "backend-developer",
