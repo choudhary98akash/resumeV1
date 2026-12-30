@@ -1,8 +1,22 @@
 {
   "profession": "frontend-developer",
   "category": "pending",
-  "updatedAt": "2026-12-25T23:17:54.278Z",
+  "updatedAt": "2026-12-30T07:37:46.622Z",
   "items": [
+    {
+      "id": "frontend-developer-20261230-0737-065",
+      "profession": "frontend-developer",
+      "role": "Frontend Developer",
+      "title": "Frontend Developer - split header",
+      "layout": "split-header",
+      "thumb": "pending/thumbs/frontend-developer/frontend-developer-20261230-0737-065.svg",
+      "data": "pending/data/frontend-developer/frontend-developer-20261230-0737-065.json",
+      "createdAt": "2026-12-30T07:37:46.622Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-30T07:37:46.621Z"
+    },
     {
       "id": "frontend-developer-20261225-2317-049",
       "profession": "frontend-developer",
