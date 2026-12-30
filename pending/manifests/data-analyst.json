@@ -1,8 +1,22 @@
 {
   "profession": "data-analyst",
   "category": "pending",
-  "updatedAt": "2026-12-26T11:27:04.887Z",
+  "updatedAt": "2026-12-30T21:48:25.476Z",
   "items": [
+    {
+      "id": "data-analyst-20261230-2148-067",
+      "profession": "data-analyst",
+      "role": "Data Analyst",
+      "title": "Data Analyst - compact",
+      "layout": "compact",
+      "thumb": "pending/thumbs/data-analyst/data-analyst-20261230-2148-067.svg",
+      "data": "pending/data/data-analyst/data-analyst-20261230-2148-067.json",
+      "createdAt": "2026-12-30T21:48:25.476Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-30T21:48:25.475Z"
+    },
     {
       "id": "data-analyst-20261226-1127-051",
       "profession": "data-analyst",
