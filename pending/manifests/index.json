@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-30T21:48:25.487Z",
+  "updatedAt": "2026-12-31T02:10:30.180Z",
   "professions": [
     {
       "id": "accountant",
@@ -36,7 +36,7 @@
     {
       "id": "devops-engineer",
       "label": "DevOps Engineer",
-      "count": 3,
+      "count": 4,
       "file": "devops-engineer.json"
     },
     {

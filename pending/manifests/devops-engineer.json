@@ -1,8 +1,22 @@
 {
   "profession": "devops-engineer",
   "category": "pending",
-  "updatedAt": "2026-12-26T17:21:23.938Z",
+  "updatedAt": "2026-12-31T02:10:30.173Z",
   "items": [
+    {
+      "id": "devops-engineer-20261231-0210-068",
+      "profession": "devops-engineer",
+      "role": "DevOps Engineer",
+      "title": "DevOps Engineer - executive",
+      "layout": "executive",
+      "thumb": "pending/thumbs/devops-engineer/devops-engineer-20261231-0210-068.svg",
+      "data": "pending/data/devops-engineer/devops-engineer-20261231-0210-068.json",
+      "createdAt": "2026-12-31T02:10:30.173Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-31T02:10:30.172Z"
+    },
     {
       "id": "devops-engineer-20261226-1721-052",
       "profession": "devops-engineer",
