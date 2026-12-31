@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2026-12-31T23:59:25.503Z",
+  "id": "digital-marketer-20261231-2359-071",
+  "profession": "digital-marketer",
+  "role": "Digital Marketing Specialist",
+  "layout": "modern-professional",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#1F2937",
+    "accent": "#BE123C",
+    "muted": "#6B7280",
+    "line": "#E5E7EB"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Meera Joshi",
+    "title": "Digital Marketing Specialist",
+    "summary": "Digital Marketing Specialist with 8+ years of experience driving growth through performance marketing and content strategy. Skilled in campaign optimization, analytics, and lead generation.",
+    "email": "meera.joshi@example.com",
+    "phone": "+91 9810964109",
+    "location": "Pune, India",
+    "linkedin": "https://linkedin.com/in/meera-joshi",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "SEO",
+    "Google Ads",
+    "Meta Ads",
+    "Content Marketing",
+    "Google Analytics",
+    "Email Marketing",
+    "Copywriting",
+    "Social Media",
+    "Conversion Optimization",
+    "Campaign Management"
+  ],
+  "experience": [
+    {
+      "role": "Digital Marketing Specialist",
+      "company": "BluePeak Solutions",
+      "location": "Pune, India",
+      "duration": "2021 - Present",
+      "bullets": [
+        "Managed paid campaigns with monthly budgets of INR 5L+ and improved ROAS by 32%.",
+        "Improved organic traffic by 45% through SEO content and on-page optimization.",
+        "Built email and landing page experiments that increased lead conversion by 18%."
+      ]
+    },
+    {
+      "role": "Junior Digital Marketing Specialist",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2018 - 2020",
+      "bullets": [
+        "Built email and landing page experiments that increased lead conversion by 18%.",
+        "Tracked campaign performance in Google Analytics and delivered actionable weekly reports."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Com",
+      "institution": "Mumbai University",
+      "year": "2015",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Lead Generation Campaign",
+      "description": "Planned and executed a multi-channel campaign that increased qualified leads.",
+      "tech": [
+        "Google Ads",
+        "Analytics",
+        "Landing Pages"
+      ]
+    }
+  ],
+  "certifications": []
+}
