@@ -1,8 +1,22 @@
 {
   "profession": "ui-ux-designer",
   "category": "pending",
-  "updatedAt": "2026-12-27T01:12:08.251Z",
+  "updatedAt": "2026-12-31T18:25:02.563Z",
   "items": [
+    {
+      "id": "ui-ux-designer-20261231-1825-070",
+      "profession": "ui-ux-designer",
+      "role": "UI/UX Designer",
+      "title": "UI/UX Designer - ats classic",
+      "layout": "ats-classic",
+      "thumb": "pending/thumbs/ui-ux-designer/ui-ux-designer-20261231-1825-070.svg",
+      "data": "pending/data/ui-ux-designer/ui-ux-designer-20261231-1825-070.json",
+      "createdAt": "2026-12-31T18:25:02.563Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2026-12-31T18:25:02.562Z"
+    },
     {
       "id": "ui-ux-designer-20261227-0112-054",
       "profession": "ui-ux-designer",
