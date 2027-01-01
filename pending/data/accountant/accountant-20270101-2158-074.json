@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 1,
+  "updatedAt": "2027-01-01T21:58:14.142Z",
+  "id": "accountant-20270101-2158-074",
+  "profession": "accountant",
+  "role": "Accountant",
+  "layout": "compact",
+  "palette": {
+    "bg": "#FFFFFF",
+    "text": "#111827",
+    "accent": "#7C3E1D",
+    "muted": "#6B7280",
+    "line": "#D6D3D1"
+  },
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "sectionsOrder": [
+    "summary",
+    "skills",
+    "experience",
+    "projects",
+    "education",
+    "certifications"
+  ],
+  "visibleSections": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "education": true,
+    "certifications": false
+  },
+  "profile": {
+    "name": "Rahul Bansal",
+    "title": "Accountant",
+    "summary": "Accountant with 5+ years of experience managing day-to-day accounting, GST/TDS compliance, and financial reporting. Known for accuracy, timely closures, and strong reconciliation practices.",
+    "email": "rahul.bansal@example.com",
+    "phone": "+91 9811004846",
+    "location": "Gurugram, India",
+    "linkedin": "https://linkedin.com/in/rahul-bansal",
+    "github": "",
+    "website": ""
+  },
+  "skills": [
+    "Tally Prime",
+    "GST",
+    "TDS",
+    "Reconciliation",
+    "Accounts Payable",
+    "Accounts Receivable",
+    "Financial Reporting",
+    "Excel",
+    "MIS",
+    "Compliance"
+  ],
+  "experience": [
+    {
+      "role": "Accountant",
+      "company": "Asterline Consulting",
+      "location": "Gurugram, India",
+      "duration": "2022 - Present",
+      "bullets": [
+        "Managed accounts payable/receivable and monthly reconciliations for 200+ vendor/customer accounts.",
+        "Prepared GST and TDS working data and supported timely statutory filings.",
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%."
+      ]
+    },
+    {
+      "role": "Junior Accountant",
+      "company": "PrimeStack Digital",
+      "location": "Jaipur, India",
+      "duration": "2019 - 2021",
+      "bullets": [
+        "Assisted in monthly closing and MIS reporting, improving reporting turnaround time by 20%.",
+        "Maintained accurate ledger entries in Tally and resolved discrepancies through regular reconciliation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA",
+      "institution": "Anna University",
+      "year": "2016",
+      "details": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Reconciliation Process Cleanup",
+      "description": "Standardized reconciliation trackers and reduced pending mismatches.",
+      "tech": [
+        "Tally",
+        "Excel",
+        "GST"
+      ]
+    }
+  ],
+  "certifications": []
+}

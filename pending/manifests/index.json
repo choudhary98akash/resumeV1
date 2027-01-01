@@ -1,12 +1,12 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2027-01-01T15:36:26.130Z",
+  "updatedAt": "2027-01-01T21:58:14.153Z",
   "professions": [
     {
       "id": "accountant",
       "label": "Accountant",
-      "count": 4,
+      "count": 5,
       "file": "accountant.json"
     },
     {
