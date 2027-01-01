@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2026-12-31T23:59:25.515Z",
+  "updatedAt": "2027-01-01T06:31:36.361Z",
   "professions": [
     {
       "id": "accountant",
@@ -84,7 +84,7 @@
     {
       "id": "sales-executive",
       "label": "Sales Executive",
-      "count": 3,
+      "count": 4,
       "file": "sales-executive.json"
     },
     {

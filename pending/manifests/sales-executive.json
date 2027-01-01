@@ -1,8 +1,22 @@
 {
   "profession": "sales-executive",
   "category": "pending",
-  "updatedAt": "2026-12-27T15:52:28.309Z",
+  "updatedAt": "2027-01-01T06:31:36.352Z",
   "items": [
+    {
+      "id": "sales-executive-20270101-0631-072",
+      "profession": "sales-executive",
+      "role": "Sales Executive",
+      "title": "Sales Executive - split header",
+      "layout": "split-header",
+      "thumb": "pending/thumbs/sales-executive/sales-executive-20270101-0631-072.svg",
+      "data": "pending/data/sales-executive/sales-executive-20270101-0631-072.json",
+      "createdAt": "2027-01-01T06:31:36.352Z",
+      "status": "pending",
+      "schemaVersion": 1,
+      "templateVersion": 1,
+      "updatedAt": "2027-01-01T06:31:36.351Z"
+    },
     {
       "id": "sales-executive-20261227-1552-056",
       "profession": "sales-executive",
