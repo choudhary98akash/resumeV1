@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2027-01-01T06:31:36.361Z",
+  "updatedAt": "2027-01-01T15:36:26.130Z",
   "professions": [
     {
       "id": "accountant",
@@ -60,7 +60,7 @@
     {
       "id": "hr-manager",
       "label": "HR Manager",
-      "count": 4,
+      "count": 5,
       "file": "hr-manager.json"
     },
     {
