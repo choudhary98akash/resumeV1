@@ -1,7 +1,7 @@
 {
   "version": 1,
   "category": "pending",
-  "updatedAt": "2027-01-01T21:58:14.153Z",
+  "updatedAt": "2027-01-02T02:33:29.533Z",
   "professions": [
     {
       "id": "accountant",
@@ -48,7 +48,7 @@
     {
       "id": "financial-analyst",
       "label": "Financial Analyst",
-      "count": 4,
+      "count": 5,
       "file": "financial-analyst.json"
     },
     {
